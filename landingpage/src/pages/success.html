@@ -1,0 +1,30 @@
+<section class="checkout-page">
+  <div class="container container--narrow success-page">
+    <p class="eyebrow eyebrow--center"><span class="eyebrow__line"></span>Danke</p>
+    <h1 id="success-title">Deine Zahlung wird geprüft.</h1>
+    <p class="checkout-panel__lead" id="success-lead">
+      Einen Moment bitte — wir bestätigen die Zahlung und schalten deinen Download frei.
+    </p>
+
+    <div id="success-error" class="checkout-error" role="alert" hidden></div>
+
+    <div id="downloads" class="downloads" hidden>
+      <h2>Dein Download</h2>
+      <p>Du kannst die Dateien direkt herunterladen. Speichere sie am besten sofort.</p>
+      <ul class="download-list" id="download-list"></ul>
+      <p class="checkout-legal">
+        Speichere die Dateien am besten lokal. Du hast {{GUARANTEE_DAYS}} Tage
+        Geld-zurück-Garantie. Bei Problemen: <a href="mailto:{{COMPANY_EMAIL}}">{{COMPANY_EMAIL}}</a>.
+      </p>
+    </div>
+
+    <p id="success-pending" class="checkout-pending" hidden>
+      Die Zahlung ist noch nicht bestätigt. Das kann bei PayPal ein paar Sekunden
+      dauern. Lade die Seite in einem Moment neu.
+    </p>
+
+    <p class="success-page__back">
+      <a class="btn btn--ghost" href="index.html">Zurück zur Startseite</a>
+    </p>
+  </div>
+</section>

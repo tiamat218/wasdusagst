@@ -1,0 +1,16 @@
+PyYAML==6.0.3
+pypdf==7.0.0
+Markdown==3.7
+PyMuPDF==1.28.2
+fonttools==4.68.0
+fastapi==0.165.0
+uvicorn==0.54.0
+stripe==17.1.0
+httpx==0.28.1
+python-dotenv==1.2.4
+email-validator==2.4.0
+brotli==1.2.1
+# Research pipeline (reels/pipeline)
+pydantic==2.14.4
+requests==2.34.2
+beautifulsoup4==4.15.0

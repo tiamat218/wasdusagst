@@ -1,0 +1,113 @@
+<section class="legal">
+  <div class="container legal__inner">
+    <p class="eyebrow"><span class="eyebrow__line"></span>Rechtliches</p>
+    <h1>Widerrufsbelehrung &amp; {{GUARANTEE_DAYS}}-Tage-Garantie</h1>
+    <p class="legal__note">Entwurf. Vor der Veröffentlichung anwaltlich prüfen lassen. Stand: {{LEGAL_UPDATED}}.</p>
+
+    <div class="widerruf-form" id="widerruf-form">
+      <h2>Vertrag widerrufen</h2>
+      <p>Du kannst deinen Widerruf hier direkt elektronisch erklären (§ 356a BGB). Du bekommst sofort eine Bestätigung mit Inhalt, Datum und Uhrzeit — und, wenn du möchtest, zusätzlich per E-Mail.</p>
+      <form id="widerruf-form-el" novalidate>
+        <div class="field">
+          <label for="w-name">Name *</label>
+          <input id="w-name" name="name" type="text" required autocomplete="name">
+        </div>
+        <div class="field">
+          <label for="w-email">E-Mail-Adresse *</label>
+          <input id="w-email" name="email" type="email" required autocomplete="email">
+        </div>
+        <div class="field">
+          <label for="w-order">Bestellnummer (falls vorhanden)</label>
+          <input id="w-order" name="order_id" type="text">
+        </div>
+        <div class="field">
+          <label for="w-message">Nachricht (optional)</label>
+          <textarea id="w-message" name="message"></textarea>
+        </div>
+        <label class="checkbox">
+          <input type="checkbox" id="w-confirm" required>
+          <span>Ich widerrufe hiermit den Vertrag über „{{SITE_NAME}}“. Mir ist bekannt, dass ich damit mein Widerrufsrecht ausübe.</span>
+        </label>
+        <div class="widerruf-error" id="widerruf-error" role="alert" hidden></div>
+        <button class="btn btn--primary" type="submit" id="w-submit">Widerruf bestätigen</button>
+        <p class="legal__note" style="margin:10px 0 0">Du kannst den Widerruf alternativ per E-Mail an <a href="mailto:{{COMPANY_EMAIL}}">{{COMPANY_EMAIL}}</a> erklären.</p>
+      </form>
+      <div class="widerruf-result" id="widerruf-result" hidden role="status" aria-live="polite"></div>
+    </div>
+
+    <h2>Widerrufsrecht</h2>
+    <p>
+      Du hast das Recht, binnen vierzehn Tagen ohne Angabe von Gründen diesen Vertrag
+      zu widerrufen. Die Widerrufsfrist beträgt vierzehn Tage ab dem Tag des
+      Vertragsschlusses.
+    </p>
+    <p>
+      Um dein Widerrufsrecht auszuüben, musst du uns mittels einer eindeutigen
+      Erklärung (z. B. per E-Mail oder über die elektronische Widerrufsfunktion oben)
+      über deinen Entschluss, diesen Vertrag zu widerrufen, informieren:
+    </p>
+    <p>
+      {{COMPANY_NAME}}<br>
+      {{COMPANY_ADDRESS}}<br>
+      E-Mail: <a href="mailto:{{COMPANY_EMAIL}}">{{COMPANY_EMAIL}}</a>
+    </p>
+    <p>
+      Du kannst dafür das beigefügte Muster-Widerrufsformular verwenden, das jedoch
+      nicht vorgeschrieben ist. Zur Wahrung der Widerrufsfrist reicht es aus, dass du
+      die Mitteilung über die Ausübung des Widerrufsrechts vor Ablauf der
+      Widerrufsfrist absendest.
+    </p>
+
+    <h2>Folgen des Widerrufs</h2>
+    <p>
+      Wenn du diesen Vertrag widerrufst, haben wir dir alle Zahlungen, die wir von dir
+      erhalten haben, unverzüglich und spätestens binnen vierzehn Tagen ab dem Tag
+      zurückzuzahlen, an dem die Mitteilung über deinen Widerruf bei uns eingegangen
+      ist. Für die Rückzahlung verwenden wir dasselbe Zahlungsmittel, das du bei der
+      ursprünglichen Transaktion eingesetzt hast; in keinem Fall werden dir wegen
+      dieser Rückzahlung Entgelte berechnet.
+    </p>
+
+    <h2>Besonderheit bei digitalen Inhalten</h2>
+    <p>
+      Bei digitalen Inhalten kann das Widerrufsrecht erlöschen, wenn wir mit der
+      Ausführung des Vertrags begonnen haben, nachdem du ausdrücklich zugestimmt hast
+      und deine Kenntnis davon bestätigt hast, dass du durch deine Zustimmung dein
+      Widerrufsrecht verlierst (§ 356 Abs. 6 BGB). Diese Zustimmung wird im Checkout
+      gesondert eingeholt. Ohne diese Zustimmung bleibt dein Widerrufsrecht bestehen.
+    </p>
+
+    <h2>Freiwillige {{GUARANTEE_DAYS}}-Tage-Geld-zurück-Garantie</h2>
+    <p>
+      Unabhängig vom gesetzlichen Widerrufsrecht geben wir dir eine freiwillige
+      {{GUARANTEE_DAYS}}-Tage-Geld-zurück-Garantie. Wenn dir der Ratgeber nicht hilft,
+      schreib uns innerhalb von {{GUARANTEE_DAYS}} Tagen nach dem Kauf eine E-Mail an
+      <a href="mailto:{{COMPANY_EMAIL}}">{{COMPANY_EMAIL}}</a>. Wir erstatten den
+      Kaufpreis ohne Nachfrage. Die gesetzlichen Rechte bleiben unberührt.
+    </p>
+
+    <h2>Muster-Widerrufsformular</h2>
+    <p>
+      Wenn du den Vertrag widerrufen willst, kannst du dieses Formular ausfüllen und
+      an uns zurücksenden:
+    </p>
+    <p>
+      An {{COMPANY_NAME}}, {{COMPANY_ADDRESS}}, E-Mail:
+      <a href="mailto:{{COMPANY_EMAIL}}">{{COMPANY_EMAIL}}</a>:<br><br>
+      Hiermit widerrufe ich den von mir abgeschlossenen Vertrag über den Kauf des
+      digitalen Ratgebers „{{SITE_NAME}}“.<br>
+      Bestellt am: ______________________<br>
+      Name: ______________________<br>
+      Anschrift: ______________________<br>
+      Unterschrift (nur bei Mitteilung auf Papier): ______________________<br>
+      Datum: ______________________
+    </p>
+
+    <h2>Hinweis</h2>
+    <p>
+      Diese Widerrufsbelehrung ist ein Entwurf und ersetzt keine Rechtsberatung. Vor
+      der Veröffentlichung muss sie anwaltlich geprüft und an den tatsächlichen
+      Checkout-Prozess angepasst werden.
+    </p>
+  </div>
+</section>

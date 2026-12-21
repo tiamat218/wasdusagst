@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#241a2b">
+  <title>{{TITLE}}</title>
+  <meta name="description" content="{{DESCRIPTION}}">
+  {{CANONICAL_TAG}}
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="{{TITLE}}">
+  <meta property="og:description" content="{{DESCRIPTION}}">
+  <meta property="og:image" content="{{OG_IMAGE}}">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="de_DE">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="{{OG_IMAGE}}">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/Fraunces-Variable-Latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/Inter-Regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/img/cover.png" as="image" fetchpriority="high">
+  <link rel="stylesheet" href="assets/css/site.css">
+  <script>document.documentElement.classList.add("js");</script>
+  {{ANALYTICS}}
+</head>
+<body data-manychat-keyword="{{MANYCHAT_KEYWORD}}">
+  <a class="skip-link" href="#main">Zum Inhalt springen</a>
+  <div class="progress" aria-hidden="true"><span data-progress></span></div>
+
+  <header class="site-header" data-header>
+    <div class="container site-header__inner">
+      <a class="brand" href="index.html" aria-label="Was du sagst — Startseite">
+        <svg class="brand__mark" viewBox="0 0 38 30" aria-hidden="true">
+          <rect x="0" y="22" width="6" height="8" rx="1.4" fill="#e08a4a" opacity=".55"/>
+          <rect x="8" y="17.5" width="6" height="12.5" rx="1.4" fill="#e08a4a" opacity=".68"/>
+          <rect x="16" y="13" width="6" height="17" rx="1.4" fill="#e08a4a" opacity=".82"/>
+          <rect x="24" y="8" width="6" height="22" rx="1.4" fill="#e08a4a"/>
+          <rect x="32" y="3" width="6" height="27" rx="1.4" fill="#a8491f"/>
+        </svg>
+        <span class="brand__name">Was du sagst<small>Praxis-Ratgeber für Eltern</small></span>
+      </a>
+      <nav class="site-nav" aria-label="Seiteninhalt">
+        <a href="index.html#stufenplan">Der Stufenplan</a>
+        <a href="index.html#vorlagen">Die 15 Vorlagen</a>
+        <a href="index.html#fuer-wen">Für wen</a>
+        <a href="index.html#fragen">Fragen</a>
+      </nav>
+      <a class="btn btn--small btn--primary" href="{{CHECKOUT_URL}}" data-checkout data-track="cta_click" data-location="header">
+        {{PRICE}} · Sofort lesen
+      </a>
+    </div>
+  </header>
+
+  <main id="main">
+    {{CONTENT}}
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <p class="footer__brand">{{SITE_NAME}}</p>
+          <p class="footer__tagline">{{TAGLINE}}</p>
+          <p class="footer__small">Kein Therapieersatz. Keine Diagnose. Keine Rechtsberatung.</p>
+        </div>
+        <div>
+          <p class="footer__heading">Rechtliches</p>
+          <ul class="footer__links">
+            <li><a href="impressum.html">Impressum</a></li>
+            <li><a href="datenschutz.html">Datenschutz</a></li>
+            <li><a href="agb.html">AGB</a></li>
+            <li><a href="widerruf.html">Widerruf &amp; Garantie</a></li>
+            <li><a href="widerruf.html#widerruf-form">Vertrag widerrufen</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="footer__heading">Hilfe</p>
+          <ul class="footer__links">
+            <li><a href="index.html#fragen">Häufige Fragen</a></li>
+            <li><a href="index.html#angebot">Das Angebot</a></li>
+            <li><a href="mailto:{{COMPANY_EMAIL}}">Kontakt</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>© {{YEAR}} {{COMPANY_NAME}}. Alle Rechte vorbehalten.</p>
+        <p>Bei akuter Gefahr: 112 · Telefonseelsorge 0800 111 0 111 · Nummer gegen Kummer 116 111 · Österreich: Rat auf Draht 147 · Schweiz: Pro Juventute 147.</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="sticky-cta" data-sticky-cta hidden>
+    <div class="sticky-cta__price">
+      <strong>{{PRICE}}</strong>
+      <span>PDF + EPUB + 15 Vorlagen</span>
+    </div>
+    <a class="btn btn--primary" href="{{CHECKOUT_URL}}" data-checkout data-track="cta_click" data-location="sticky">
+      Jetzt sichern
+    </a>
+  </div>
+
+  <div class="toast" data-toast role="status" aria-live="polite" hidden></div>
+
+  <script src="assets/js/site.js" defer></script>
+  {{PAGE_SCRIPT}}
+</body>
+</html>

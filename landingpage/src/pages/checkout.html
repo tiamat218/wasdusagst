@@ -1,0 +1,86 @@
+<section class="checkout-page">
+  <div class="container checkout-grid">
+    <section class="checkout-panel" aria-labelledby="checkout-title">
+      <h1 id="checkout-title"><span class="line">Dein Buch.</span><span class="line">Sofort verfügbar.</span></h1>
+      <p class="checkout-guarantee">
+        <span class="checkout-guarantee__icon" aria-hidden="true">✓</span>
+        <span><strong>{{GUARANTEE_DAYS}} Tage Geld zurück</strong> · ohne Nachfrage</span>
+      </p>
+
+      <div class="checkout-steps" aria-label="Ablauf">
+        <span class="is-current">1. Bestätigen</span>
+        <span>2. Bezahlen</span>
+        <span>3. Sofort erhalten</span>
+      </div>
+
+      <div class="checkout-product-card">
+        <div class="checkout-product-card__main">
+          <img src="assets/img/cover.png" width="1600" height="2560" alt="Cover: Was du sagst, wenn dein Kind nicht mehr zur Schule geht">
+          <div class="checkout-product-card__copy">
+            <strong>Was du sagst, wenn dein Kind nicht mehr zur Schule geht</strong>
+            <span class="checkout-product-card__sub">Buch (PDF + EPUB) + 15 Vorlagen zum Ausdrucken + Notfallkarte + 7-Tage-Start · sofort per E-Mail</span>
+            <span class="checkout-product-card__meta">~95 Seiten · 12 Kapitel · 15 Vorlagen</span>
+          </div>
+          <span class="checkout-product-card__price">{{PRICE}}<small>einmalig</small></span>
+        </div>
+      </div>
+
+      <p class="checkout-email-note" id="checkout-email-note" hidden>
+        <strong>Buch per E-Mail:</strong> Nach dem Kauf bekommst du die Download-Links für Buch (PDF + EPUB), Vorlagen, Notfallkarte und 7-Tage-Start direkt per Mail — zusätzlich zur Download-Seite.
+      </p>
+
+      <form id="checkout-form" novalidate>
+        <fieldset class="consent-group">
+          <legend>Bevor du zahlst</legend>
+          <label class="checkbox">
+            <input type="checkbox" id="consent-agb" required>
+            <span>Ich akzeptiere die <a href="agb.html" target="_blank" rel="noopener">AGB</a> und habe die <a href="widerruf.html" target="_blank" rel="noopener">Widerrufsbelehrung</a> gelesen.</span>
+          </label>
+          <label class="checkbox">
+            <input type="checkbox" id="consent-digital" required>
+            <span>Ich stimme der sofortigen Ausführung des Vertrags vor Ablauf der Widerrufsfrist zu und bestätige, dass mein Widerrufsrecht damit erlischt (§ 356 Abs. 6 BGB).</span>
+          </label>
+          <label class="checkbox">
+            <input type="checkbox" id="consent-health" required>
+            <span>Ich willige ausdrücklich ein, dass meine Bestelldaten zur Abwicklung des Buchkaufs verarbeitet werden, da die Bestellung Rückschlüsse auf die gesundheitliche Situation meines Kindes zulassen kann (Art. 9 Abs. 2 lit. a DSGVO).</span>
+          </label>
+        </fieldset>
+
+        <div id="checkout-error" class="checkout-error" role="alert" hidden></div>
+
+        <div class="payment-options">
+          <p class="payment-label">Zahlungsart</p>
+
+          <div id="paypal-block">
+            <div id="paypal-container" class="paypal-container" aria-label="Mit PayPal zahlen"></div>
+            <div class="payment-divider" id="payment-divider"><span>oder</span></div>
+          </div>
+          <p class="payment-hint" id="paypal-fallback" hidden></p>
+
+          <button type="button" class="btn btn--dark btn--block payment-stripe" id="stripe-button" data-label="Zahlungspflichtig bestellen — Karte · Apple Pay · Google Pay">
+            <svg class="payment-stripe__icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="2.5" y="5" width="19" height="14" rx="2.5"/>
+              <path d="M2.5 9.5h19"/>
+              <path d="M6 14.5h4"/>
+            </svg>
+            <span>Zahlungspflichtig bestellen — Karte · Apple Pay · Google Pay</span>
+          </button>
+
+          <div id="mock-panel" class="mock-panel" hidden>
+            <p><strong>Testmodus:</strong> Es wird keine echte Zahlung ausgelöst.</p>
+            <button type="button" class="btn btn--primary btn--block" id="mock-stripe">Testzahlung Stripe</button>
+            <button type="button" class="btn btn--ghost btn--block" id="mock-paypal">Testzahlung PayPal</button>
+          </div>
+        </div>
+
+        <p class="checkout-legal">
+          Gesamtpreis: {{PRICE}} (einmalig). Zahlung über Stripe oder PayPal. Es gelten die
+          <a href="agb.html">AGB</a>, die <a href="datenschutz.html">Datenschutzerklärung</a> und die
+          <a href="widerruf.html">Widerrufsbelehrung</a>. Du hast zusätzlich {{GUARANTEE_DAYS}} Tage Geld-zurück-Garantie.
+        </p>
+        <p class="checkout-help">Fragen?
+          <a href="mailto:{{COMPANY_EMAIL}}">Schreib mir persönlich</a>.</p>
+      </form>
+    </section>
+  </div>
+</section>

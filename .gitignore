@@ -1,0 +1,53 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Secrets / local config
+.env
+.env.*
+!.env.example
+
+# Generated data / caches
+*.log
+
+# Node
+node_modules/
+dist/
+.next/
+.cache/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor
+.vscode/
+.idea/
+
+# Local tools (binary downloads, not committed)
+tools/epubcheck/
+
+# Raw research scrapes (reproducible, ~107 MB)
+research/02_market/_raw/
+
+# Ebook draft build artifacts (reproducible)
+product/ebook/build/wasdusagst-ebook-draft.pdf
+product/ebook/build/wasdusagst-ebook-draft.html
+product/ebook/build/wasdusagst-ebook-draft.epub
+product/ebook/build/wasdusagst-ebook-draft-epub.html
+product/ebook/build/wasdusagst-ebook-print-draft.pdf
+product/ebook/build/wasdusagst-ebook-print-draft.html
+product/ebook/build/*-new.pdf
+product/ebook/build/leseprobe.html
+product/ebook/build/leseprobe.pdf
+product/extras/build/
+
+# Checkout runtime data
+checkout/data/

@@ -1,0 +1,365 @@
+/* „Was du sagst, wenn dein Kind nicht mehr zur Schule geht“ — PDF-Stylesheet
+   Design: „Morgenlicht & Stufen“ — warmes Papier, tiefes Pflaumen, Apricot.
+   Schrift: Fraunces (Display), Source Serif 4 (Text), Inter (UI/Tabellen). */
+
+@font-face { font-family: "Inter"; src: url("fonts/Inter-Regular.ttf") format("truetype"); font-weight: 400; font-style: normal; font-display: block; }
+@font-face { font-family: "Inter"; src: url("fonts/Inter-Medium.ttf") format("truetype"); font-weight: 500; font-style: normal; font-display: block; }
+@font-face { font-family: "Inter"; src: url("fonts/Inter-SemiBold.ttf") format("truetype"); font-weight: 600; font-style: normal; font-display: block; }
+@font-face { font-family: "Inter"; src: url("fonts/Inter-Bold.ttf") format("truetype"); font-weight: 700; font-style: normal; font-display: block; }
+@font-face { font-family: "Source Serif 4"; src: url("fonts/SourceSerif4-Regular.ttf") format("truetype"); font-weight: 400; font-style: normal; font-display: block; }
+@font-face { font-family: "Source Serif 4"; src: url("fonts/SourceSerif4-SemiBold.ttf") format("truetype"); font-weight: 600; font-style: normal; font-display: block; }
+@font-face { font-family: "Source Serif 4"; src: url("fonts/SourceSerif4-Bold.ttf") format("truetype"); font-weight: 700; font-style: normal; font-display: block; }
+@font-face { font-family: "Fraunces"; src: url("fonts/Fraunces-Medium.ttf") format("truetype"); font-weight: 500; font-style: normal; font-display: block; }
+@font-face { font-family: "Fraunces"; src: url("fonts/Fraunces-SemiBold.ttf") format("truetype"); font-weight: 600; font-style: normal; font-display: block; }
+@font-face { font-family: "Fraunces"; src: url("fonts/Fraunces-Bold.ttf") format("truetype"); font-weight: 700; font-style: normal; font-display: block; }
+@font-face { font-family: "Fraunces"; src: url("fonts/Fraunces-MediumItalic.ttf") format("truetype"); font-weight: 500; font-style: italic; font-display: block; }
+@font-face { font-family: "Fraunces"; src: url("fonts/Fraunces-SemiBoldItalic.ttf") format("truetype"); font-weight: 600; font-style: italic; font-display: block; }
+
+@page {
+  size: A4;
+  margin: 21mm 19mm 21mm 19mm;
+  background: #fbf6ee;
+}
+
+@page cover {
+  size: A4;
+  margin: 0;
+  background: #241a2b;
+}
+
+:root {
+  --ink: #2a2030;
+  --ink-strong: #1c1422;
+  --muted: #6b6070;
+  --paper: #fbf6ee;
+  --accent: #a8491f;
+  --accent-bright: #e08a4a;
+  --accent-soft: #f1e3d3;
+  --warm: #f6ecdd;
+  --sage: #6f7f6b;
+  --safety: #8a2f2f;
+  --safety-soft: #f8e7e1;
+  --rule: #e0d2bd;
+}
+
+* { box-sizing: border-box; }
+
+html {
+  font-size: 11pt;
+  background: var(--paper);
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+
+body {
+  margin: 0;
+  color: var(--ink);
+  background: transparent;
+  font-family: "Source Serif 4", Georgia, "Times New Roman", serif;
+  line-height: 1.58;
+  text-rendering: optimizeLegibility;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+
+.page-bg {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: var(--paper);
+  z-index: -1;
+}
+
+/* ---------- Cover ---------- */
+
+.cover {
+  width: 210mm;
+  height: 297mm;
+  padding: 30mm 24mm 22mm 24mm;
+  background:
+    radial-gradient(120% 70% at 78% 100%, rgba(240, 161, 96, 0.55) 0%, rgba(240, 161, 96, 0) 62%),
+    linear-gradient(180deg, #241a2b 0%, #271c30 48%, #44263c 76%, #7a3a3e 92%, #b4553c 100%);
+  color: #fbf6ee;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  break-after: page;
+  page: cover;
+  position: relative;
+  overflow: hidden;
+}
+
+.cover .kicker {
+  font-family: "Inter", "Segoe UI", Arial, sans-serif;
+  font-size: 9pt;
+  font-weight: 600;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: #f0c48f;
+}
+
+.cover .rule {
+  width: 30mm;
+  height: 1.2mm;
+  background: #e08a4a;
+  margin: 8mm 0 11mm 0;
+}
+
+.cover h1 {
+  font-family: "Fraunces", Georgia, serif;
+  font-weight: 600;
+  font-size: 47pt;
+  line-height: 1.02;
+  margin: 0 0 10mm 0;
+  color: #fbf6ee;
+  letter-spacing: -0.01em;
+  border: none;
+  padding: 0;
+}
+
+.cover .subtitle {
+  font-family: "Fraunces", Georgia, serif;
+  font-weight: 500;
+  font-style: italic;
+  font-size: 14pt;
+  line-height: 1.42;
+  color: #ecdccb;
+  max-width: 150mm;
+}
+
+.cover .author {
+  font-family: "Inter", "Segoe UI", Arial, sans-serif;
+  font-size: 11pt;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  color: #f0c48f;
+  margin-top: 12mm;
+}
+
+.cover .steps {
+  display: flex;
+  align-items: flex-end;
+  gap: 2.2mm;
+  height: 24mm;
+  margin-bottom: 9mm;
+}
+
+.cover .steps span {
+  display: block;
+  width: 15mm;
+  background: linear-gradient(180deg, #f6d3a4 0%, #e08a4a 100%);
+  border-radius: 1.2mm 1.2mm 0 0;
+}
+
+.cover .steps span:nth-child(1) { height: 5mm; opacity: 0.55; }
+.cover .steps span:nth-child(2) { height: 9.5mm; opacity: 0.65; }
+.cover .steps span:nth-child(3) { height: 14mm; opacity: 0.75; }
+.cover .steps span:nth-child(4) { height: 18.5mm; opacity: 0.88; }
+.cover .steps span:nth-child(5) { height: 23mm; opacity: 1; }
+
+.cover .footer {
+  font-family: "Inter", "Segoe UI", Arial, sans-serif;
+  font-size: 8.5pt;
+  line-height: 1.5;
+  color: #e2d3df;
+  border-top: 0.5pt solid rgba(251, 246, 238, 0.3);
+  padding-top: 5mm;
+}
+
+/* ---------- Table of contents ---------- */
+
+.toc {
+  break-after: page;
+  padding-top: 2mm;
+}
+
+.toc h2 {
+  font-family: "Fraunces", Georgia, serif;
+  font-weight: 600;
+  font-size: 21pt;
+  color: var(--ink-strong);
+  margin-top: 0;
+  margin-bottom: 3mm;
+  text-align: left;
+  letter-spacing: 0.005em;
+}
+
+.toc .toc-part {
+  font-family: "Inter", "Segoe UI", Arial, sans-serif;
+  font-size: 9pt;
+  font-weight: 700;
+  color: var(--accent);
+  margin: 2.6mm 0 0.5mm 0;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.toc ol {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.toc li {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: 10pt;
+  padding: 0.5mm 0;
+  border-bottom: 0.4pt dotted var(--rule);
+  break-inside: avoid;
+}
+
+.toc a { color: var(--ink); text-decoration: none; }
+
+/* ---------- Document sections ---------- */
+
+.doc { break-before: page; }
+.doc:first-of-type { break-before: auto; }
+
+h1, h2, h3 {
+  font-family: "Fraunces", Georgia, serif;
+  font-weight: 600;
+  color: var(--ink-strong);
+  line-height: 1.2;
+  break-after: avoid;
+}
+
+h1 {
+  font-size: 26pt;
+  margin: 0 0 5mm 0;
+  padding-bottom: 3mm;
+  border-bottom: 0.8pt solid var(--rule);
+}
+
+h1::before {
+  content: "";
+  display: block;
+  width: 14mm;
+  height: 1.2mm;
+  background: var(--accent-bright);
+  margin-bottom: 3mm;
+}
+
+h2 {
+  font-size: 15.5pt;
+  margin: 9mm 0 3mm 0;
+  color: var(--accent);
+}
+
+h3 {
+  font-size: 12.5pt;
+  margin: 6mm 0 1.5mm 0;
+}
+
+h4 {
+  font-family: "Inter", "Segoe UI", Arial, sans-serif;
+  font-size: 8.5pt;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin: 5mm 0 1.5mm 0;
+  color: var(--accent);
+  break-after: avoid;
+}
+
+p { margin: 0 0 3.2mm 0; orphans: 3; widows: 3; }
+
+ul, ol { margin: 0 0 3.5mm 0; padding-left: 6mm; }
+li { margin-bottom: 1.2mm; }
+
+strong { color: var(--ink-strong); }
+em { color: #3a2c40; }
+
+hr {
+  border: none;
+  border-top: 0.5pt solid var(--rule);
+  margin: 7mm 0;
+}
+
+/* ---------- Blockquotes ---------- */
+
+blockquote {
+  margin: 4mm 0;
+  padding: 3.5mm 5mm;
+  background: var(--warm);
+  border-left: 1.2mm solid var(--accent-bright);
+  border-radius: 0 1.2mm 1.2mm 0;
+  font-size: 10.5pt;
+  line-height: 1.52;
+  break-inside: avoid;
+}
+
+blockquote p:last-child { margin-bottom: 0; }
+
+blockquote.template {
+  background: #fdf8ef;
+  border: 0.5pt solid #e2c9a5;
+  border-left: 1.8mm solid var(--accent-bright);
+  border-radius: 1.5mm;
+  font-style: italic;
+  font-size: 10.8pt;
+  padding: 4.5mm 5.5mm;
+}
+
+blockquote.safety {
+  background: var(--safety-soft);
+  border-left-color: var(--safety);
+  color: #3b1f1f;
+  font-size: 10pt;
+}
+
+blockquote.safety strong { color: var(--safety); }
+
+blockquote.goal, blockquote.evidence, blockquote.note {
+  background: var(--warm);
+  border-left-color: var(--accent-bright);
+}
+
+/* ---------- Tables ---------- */
+
+table {
+  width: 100%;
+  max-width: 100%;
+  table-layout: auto;
+  border-collapse: collapse;
+  margin: 4mm 0 5mm 0;
+  font-family: "Inter", "Segoe UI", Arial, sans-serif;
+  font-size: 8.6pt;
+  line-height: 1.4;
+}
+
+th, td { overflow-wrap: break-word; hyphens: auto; vertical-align: top; }
+thead { display: table-header-group; background: var(--accent-soft); }
+th {
+  text-align: left;
+  font-weight: 600;
+  color: var(--ink-strong);
+  border-bottom: 0.8pt solid #c9a988;
+  padding: 2mm 2mm;
+}
+td { border-bottom: 0.4pt solid var(--rule); padding: 2mm 2mm; }
+tr { break-inside: avoid; }
+
+/* ---------- Checklists ---------- */
+
+.task-list { list-style: none; padding-left: 0; }
+.task-list li { margin-bottom: 2mm; }
+.checkbox {
+  display: inline-block;
+  width: 4mm;
+  height: 4mm;
+  border: 0.7pt solid var(--accent);
+  border-radius: 0.6mm;
+  margin-right: 2mm;
+  vertical-align: -0.4mm;
+}
+
+/* ---------- Links and small print ---------- */
+
+a { color: var(--accent); text-decoration: none; }
+.small, .disclaimer { font-size: 9.5pt; color: var(--muted); }
+
+.page-break { break-before: page; }
+.no-break { break-inside: avoid; }
+.doc > h1:first-child { margin-top: 0; }

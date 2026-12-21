@@ -1,0 +1,65 @@
+# PROGRESS — Schul-System (N02, Neustart von null)
+
+## 2026-12-21 — Phase 1: Tiefenrecherche (7 parallele Stränge)
+
+- Neues Projekt `Schul-System/` angelegt. Die Altversuche (`Kinder-System/`,
+  `unser-neuanfang/`) bleiben unberührt — nur Negativ-Referenz.
+- `research/00_BRIEF.md` geschrieben (Mission, 5 Fragen, harte Regeln, Stränge).
+- 7 Research-Agenten parallel, alle abgeschlossen:
+  | Strang | Ordner | Deliverable |
+  |---|---|---|
+  | 01 Stimme der Eltern | `research/01_voice-of-parent/` | `VOICE.md` (40 Zitate, 15 Szenen, Sprachbank, Top-10-Ängste/Wünsche/Einwände, 40 Suchphrasen) |
+  | 02 Markt & Wettbewerb | `research/02_market/` | `MARKT.md` (332 Amazon-Treffer, 222 ASINs, 55 Produktseiten; Lücken; 12 Muster) |
+  | 03 Evidenz & Safety | `research/03_evidence/` | `EVIDENZ.md` (31 Quellen, 15 Versprechens-Regeln, Notrufnummern geprüft) |
+  | 04 Psychologie & Sales | `research/04_psych-sales/` | `SALES-PLAYBOOK.md` (20 Prinzipien, Käuferpsychologie, LP-Bogen, Einwände, 25 Hooks) |
+  | 05 Positionierung & Segmente | `research/05_positioning/` | `POSITIONIERUNG.md` (10 Segmente, 7 Territorien, T2 gewinnt, 15 Titel, 20 Hooks) |
+  | 06 Buch-Handwerk | `research/06_bookcraft/` | `BOOKCRAFT.md` (Vergleichstitel, 3 Gliederungen, Preis/Paket) |
+  | 07 Recht & Compliance | `research/07_legal/` | `RECHT.md` (HWG/UWG, DSGVO, AI Act, § 356a, 15 Do/Don'ts, Ampel) |
+- `research/08_synthesis/SYNTHESE.md` + `KONZEPT.md`: Entscheidungen (T2, Titel T-05,
+  Der Stufenplan, 29 €, 4 Teile/12 Kapitel/15 Vorlagen, Design „Morgenlicht & Stufen“,
+  Katrin Kaiser als transparente KI-Figur).
+
+## 2026-12-21 — Phase 2: Buch (von null)
+
+- Manuskript: 22 Dateien, ~24.700 Wörter, 4 Teile, 12 Kapitel, 15 nummerierte Vorlagen,
+  Situations-Finder, 7-Tage-Start, Hilfe & Notfall (DE/AT/CH), „Woher das kommt“ (Quellen mit DOI/PMID).
+- Build-Pipeline (aus v2 übernommen, umgebaut): Fraunces-Instanzen, neues Theme, Cover-HTML,
+  Token `Titel`/Bookmark-Fix, Template-Blockquote-Absätze, Tabellen `auto`.
+- Outputs: **PDF 96 S. / 23 Lesezeichen**, Print-PDF, **EPUB 793 KB (epubcheck 0/0)**,
+  **Leseprobe 17 S.**, Cover 1600×2560, Linter 0 Sätze ≥ 25 Wörter.
+- Bonus-PDFs (`product/extras/build_extras.py`): **15 Vorlagen (16 S.)**, **Notfallkarte (1 S.)**,
+  **7-Tage-Start (2 S.)** → `dist/`.
+
+## 2026-12-21 — Phase 3: Website (neu), Checkout, Recht
+
+- Landingpage neu gestaltet (eigenes CSS aus „Morgenlicht & Stufen“): Hero mit Feind-Zitat,
+  Spiegel, Entlastung, Umdeutung (Kreislauf + 3 Gesichter), Stufenplan (3 Schritte + Treppe),
+  15 Vorlagen (3 Karten + Liste), Was drin ist, Für wen + Safety, Evidenz + Autorin, Angebot,
+  6 FAQ, Finale, Footer. Keine Leseprobe auf der Seite. JSON-LD (Product + FAQ).
+- OG-Bild, Favicon, Fonts (Fraunces woff2 + Inter).
+- Legal: Impressum (KI-Hinweis korrigiert), Datenschutz (Empfänger, Speicherdauer, Widerruf,
+  kein Newsletter/Profiling), AGB (Gesamtpreis, 5 Dateien, § 356a-Hinweis), Widerruf mit
+  **elektronischer Widerrufsfunktion (§ 356a BGB)** + `widerruf.js`.
+- Backend: Preis 2900, 5 Produktdateien, `WDS-`-Präfix, `AGB_VERSION 2026-12-21`,
+  `/api/widerruf` (Bestätigung + Support-Kopie per Mail), E-Mail-Texte/Templates neu.
+  **48/48 Tests grün.**
+- Previews (`tools/make_previews.py`) + REVIEW.html (`tools/build_review_sheet.py`).
+
+## 2026-12-21 — Feinschliff nach Feedback (Devrim)
+
+- Website: Satz „Sie müssen konsequenter sein.“ komplett entfernt (Hero, Spiegel-Zitat, OG-Bild).
+  Hero jetzt Titel + Nutzen-Lead; Spiegel-Zitat aus Kind-Perspektive („Ich will in die Schule,
+  aber ich kann nicht.“).
+- KI-Hinweise nur noch im Impressum: aus Footer (Website + Checkout), Autorenbox und Cover
+  entfernt; Impressum (Website + Buch am Buchende) bleibt die einzige Stelle.
+- Buch & Leseprobe: Impressum ans Buchende verschoben (`22_impressum.md`), Titelseite sauber;
+  „Über dieses Buch“ ohne KI-/Fiktions-Formulierung.
+- Layout: einheitlicher Creme-Hintergrund bis in die Ränder (`@page { background }`), keine weißen
+  Ränder mehr; dezente Seitenzahlen unten mittig (ab S. 2, ohne Cover); TOC bleibt einseitig.
+- Checkout: Hinweiszeile unter „Zahlungsart“ entfernt; Button „Zahlungspflichtig bestellen“ bleibt.
+- Neu gebaut: PDF **97 S. / 24 Lesezeichen**, Print 92 S., EPUB (epubcheck 0/0),
+  Leseprobe **18 S.**, Website (11 Seiten), OG-Bild, Cover, Previews + REVIEW.html. **48/48 Tests grün.**
+
+## Offen
+
+- [ ] Freigabe, Domain/E-Mail, Keys + Webhooks, anwaltliche Prüfung, Reels.

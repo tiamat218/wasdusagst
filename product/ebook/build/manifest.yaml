@@ -1,0 +1,65 @@
+title: "Was du sagst, wenn dein Kind nicht mehr zur Schule geht"
+subtitle: "15 Wort-für-Wort-Vorlagen für dein Kind, die Schule und das Amt – und der Stufenplan, der euch Schritt für Schritt zurück in den Schulalltag begleitet"
+author: "Katrin Kaiser"
+language: "de"
+edition: "1. Auflage 2026"
+description: "Ein Praxis-Ratgeber für Eltern: 15 Wort-für-Wort-Vorlagen für Kind, Schule und Amt, der Stufenplan in 5 Stufen, 7-Tage-Start. Kein Therapieersatz, keine Diagnose, keine Rechtsberatung."
+files:
+  - 00_titel.md
+  - 01_so_liest_du_dieses_buch.md
+  - 02_die_15_vorlagen_auf_einen_blick.md
+  - 03_wenn_du_heute_nur_einen_satz_brauchst.md
+  - 04_warum_ich_dieses_buch_geschrieben_habe.md
+  - 05_kapitel_01_der_falsche_kampf.md
+  - 06_kapitel_02_drei_gesichter.md
+  - 07_kapitel_03_die_no_go_liste.md
+  - 08_kapitel_04_das_sichere_gegenueber.md
+  - 09_kapitel_05_die_15_vorlagen.md
+  - 10_kapitel_06_die_schule_ins_boot_holen.md
+  - 11_kapitel_07_wenn_das_amt_schreibt.md
+  - 12_kapitel_08_der_stufenplan.md
+  - 13_kapitel_09_die_unsichtbare_last.md
+  - 14_kapitel_10_dein_anker.md
+  - 15_kapitel_11_die_schwierigen_fragen.md
+  - 16_kapitel_12_die_naechsten_7_tage.md
+  - 17_hilfe_und_notfall.md
+  - 18_schlusswort.md
+  - 19_ueber_dieses_buch.md
+  - 20_woher_das_kommt.md
+  - 21_danke.md
+  - 22_impressum.md
+toc_parts:
+  - title: "Vor dem ersten Kapitel"
+    entries:
+      - "So liest du dieses Buch"
+      - "Die 15 Vorlagen auf einen Blick"
+      - "Wenn du heute nur einen Satz brauchst"
+      - "Warum ich dieses Buch geschrieben habe"
+  - title: "Teil I — Verstehen"
+    entries:
+      - "Kapitel 1: Der falsche Kampf"
+      - "Kapitel 2: Drei Gesichter"
+      - "Kapitel 3: Die No-Go-Liste"
+  - title: "Teil II — Worte finden"
+    entries:
+      - "Kapitel 4: Das sichere Gegenüber"
+      - "Kapitel 5: Die 15 Vorlagen"
+      - "Kapitel 6: Die Schule ins Boot holen"
+  - title: "Teil III — Stufen gehen"
+    entries:
+      - "Kapitel 7: Wenn das Amt schreibt"
+      - "Kapitel 8: Der Stufenplan"
+      - "Kapitel 9: Die unsichtbare Last"
+      - "Kapitel 10: Dein Anker"
+  - title: "Teil IV — Dein Weg"
+    entries:
+      - "Kapitel 11: Die schwierigen Fragen"
+      - "Kapitel 12: Die nächsten 7 Tage"
+  - title: "Am Ende"
+    entries:
+      - "Hilfe & Notfall"
+      - "Schlusswort"
+      - "Über dieses Buch"
+      - "Woher das kommt"
+      - "Danke"
+      - "Impressum"

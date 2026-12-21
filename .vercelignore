@@ -1,0 +1,18 @@
+# Vercel deploy: FastAPI app + static site + product files.
+/research
+/review
+/product
+/dist
+/tools
+/.claude
+/README.md
+/PROGRESS.md
+/REVIEW.html
+/landingpage/src
+/landingpage/tools
+/landingpage/build.py
+/landingpage/site.config.json
+/checkout/data
+/checkout/tests
+/checkout/README.md
+/checkout/smoke_live.py

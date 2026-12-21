@@ -1,0 +1,25 @@
+{
+  "site_name": "Was du sagst, wenn dein Kind nicht mehr zur Schule geht",
+  "tagline": "15 Wort-für-Wort-Vorlagen für dein Kind, die Schule und das Amt – und der Stufenplan, der euch Schritt für Schritt zurück in den Schulalltag begleitet",
+  "price_eur": 29,
+  "guarantee_days": 30,
+  "checkout_url": "checkout.html",
+  "checkout_provider": "Stripe oder PayPal",
+  "manychat_keyword": "STUFEN",
+  "audio_status": "none",
+  "company": {
+    "name": "Devrim Cebe",
+    "address": "Wilhelmstr. 66, 63911 Klingenberg am Main",
+    "email": "katrin@wasdusagst.de",
+    "phone": "",
+    "vat_id": "",
+    "responsible": "Devrim Cebe"
+  },
+  "analytics": {
+    "enabled": false,
+    "provider": "plausible",
+    "domain": ""
+  },
+  "legal_updated": "2026-12-21",
+  "canonical_base": "https://wasdusagst.de"
+}

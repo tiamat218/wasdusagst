@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#241a2b">
+  <meta name="robots" content="noindex,nofollow">
+  <title>Testzahlung — Was du sagst, wenn dein Kind nicht mehr zur Schule geht</title>
+  <meta name="description" content="Lokaler Testmodus für den Checkout.">
+  <link rel="icon" href="assets/img/favicon.svg?v=6c3c7cd703" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/Fraunces-Variable-Latin.woff2?v=6c3c7cd703" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/Inter-Regular.woff2?v=6c3c7cd703" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/site.css?v=6c3c7cd703">
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body class="checkout-body">
+  <a class="skip-link" href="#main">Zum Inhalt springen</a>
+
+  <header class="checkout-header">
+    <div class="container checkout-header__inner">
+      <a class="brand" href="index.html" aria-label="Was du sagst — Startseite">
+        <svg class="brand__mark" viewBox="0 0 38 30" aria-hidden="true">
+          <rect x="0" y="22" width="6" height="8" rx="1.4" fill="#e08a4a" opacity=".55"/>
+          <rect x="8" y="17.5" width="6" height="12.5" rx="1.4" fill="#e08a4a" opacity=".68"/>
+          <rect x="16" y="13" width="6" height="17" rx="1.4" fill="#e08a4a" opacity=".82"/>
+          <rect x="24" y="8" width="6" height="22" rx="1.4" fill="#e08a4a"/>
+          <rect x="32" y="3" width="6" height="27" rx="1.4" fill="#a8491f"/>
+        </svg>
+        <span class="brand__name">Was du sagst<small>Praxis-Ratgeber für Eltern</small></span>
+      </a>
+      <p class="checkout-header__secure">
+        <svg class="lock-icon" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>
+        Sichere Zahlung
+      </p>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="checkout-page">
+  <div class="container container--narrow success-page">
+    <p class="eyebrow eyebrow--center"><span class="eyebrow__line"></span>Testmodus</p>
+    <h1>Testzahlung</h1>
+    <p class="checkout-panel__lead">
+      Dieser Modus simuliert die Zahlung. Es wird kein Geld bewegt.
+    </p>
+    <div class="checkout-panel">
+      <p><strong>Bestellung:</strong> <code id="mock-order">—</code></p>
+      <p><strong>Anbieter:</strong> <span id="mock-provider">—</span></p>
+      <button type="button" class="btn btn--primary btn--block" id="mock-pay">Testzahlung abschließen</button>
+      <p class="checkout-legal" id="mock-error" hidden></p>
+    </div>
+  </div>
+</section>
+
+  </main>
+
+  <footer class="checkout-footer">
+    <div class="container checkout-footer__inner">
+      <p>Kein Therapieersatz. Keine Diagnose. Keine Rechtsberatung.</p>
+      <nav aria-label="Rechtliches">
+        <a href="impressum.html">Impressum</a>
+        <a href="datenschutz.html">Datenschutz</a>
+        <a href="agb.html">AGB</a>
+        <a href="widerruf.html">Widerruf</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="assets/js/checkout-common.js?v=6c3c7cd703" defer></script>
+  <script src="assets/js/mock-pay.js?v=6c3c7cd703" defer></script>
+</body>
+</html>

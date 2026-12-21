@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<title>Cover — Was du sagst, wenn dein Kind nicht mehr zur Schule geht</title>
+<style>
+  @font-face { font-family: "Inter"; src: url("../fonts/Inter-Regular.ttf") format("truetype"); font-weight: 400; }
+  @font-face { font-family: "Inter"; src: url("../fonts/Inter-Medium.ttf") format("truetype"); font-weight: 500; }
+  @font-face { font-family: "Inter"; src: url("../fonts/Inter-SemiBold.ttf") format("truetype"); font-weight: 600; }
+  @font-face { font-family: "Fraunces"; src: url("../fonts/Fraunces-Medium.ttf") format("truetype"); font-weight: 500; font-style: normal; }
+  @font-face { font-family: "Fraunces"; src: url("../fonts/Fraunces-SemiBold.ttf") format("truetype"); font-weight: 600; font-style: normal; }
+  @font-face { font-family: "Fraunces"; src: url("../fonts/Fraunces-Bold.ttf") format("truetype"); font-weight: 700; font-style: normal; }
+  @font-face { font-family: "Fraunces"; src: url("../fonts/Fraunces-MediumItalic.ttf") format("truetype"); font-weight: 500; font-style: italic; }
+
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    width: 1600px; height: 2560px;
+    position: relative;
+    overflow: hidden;
+    background: #241a2b;
+    color: #fbf6ee;
+    font-family: "Fraunces", Georgia, serif;
+    background-image:
+      radial-gradient(1150px 820px at 82% 104%, rgba(240, 161, 96, 0.72) 0%, rgba(240, 161, 96, 0.0) 64%),
+      radial-gradient(900px 700px at 8% 96%, rgba(180, 85, 60, 0.46) 0%, rgba(180, 85, 60, 0.0) 62%),
+      linear-gradient(180deg, #22182a 0%, #281c31 46%, #47273c 74%, #7b3a3e 92%, #b4553c 100%);
+  }
+  .grain {
+    position: absolute; inset: 0;
+    opacity: 0.10;
+    background-image: radial-gradient(rgba(255,255,255,0.6) 0.6px, transparent 0.9px);
+    background-size: 9px 9px;
+  }
+  .cover {
+    position: absolute; inset: 0;
+    padding: 170px 150px 130px 150px;
+    display: flex; flex-direction: column;
+    text-align: left;
+  }
+  .kicker {
+    font-family: "Inter", sans-serif; font-weight: 600;
+    font-size: 30px; letter-spacing: 0.24em; text-transform: uppercase;
+    color: #f0c48f;
+  }
+  .rule { width: 150px; height: 7px; background: #e08a4a; margin: 58px 0 76px 0; }
+  h1 {
+    font-family: "Fraunces", Georgia, serif;
+    font-weight: 600;
+    font-size: 156px; line-height: 1.04; letter-spacing: -0.012em;
+    margin: 0;
+    color: #fbf6ee;
+  }
+  h1 span { display: block; white-space: nowrap; }
+  .subtitle {
+    font-family: "Fraunces", Georgia, serif;
+    font-weight: 500; font-style: italic;
+    font-size: 50px; line-height: 1.36;
+    color: #ecdccb;
+    max-width: 1270px;
+    margin: 86px 0 0 0;
+  }
+  .author {
+    font-family: "Inter", sans-serif; font-weight: 600;
+    font-size: 40px; letter-spacing: 0.05em;
+    color: #f0c48f;
+    margin-top: 74px;
+  }
+  .author small {
+    display: block;
+    font-family: "Inter", sans-serif; font-weight: 500;
+    font-size: 24px; letter-spacing: 0.05em;
+    color: #d7b79a;
+    margin-top: 14px;
+  }
+  .steps {
+    position: absolute; left: 150px; bottom: 300px;
+    display: flex; align-items: flex-end; gap: 22px;
+    height: 390px;
+  }
+  .steps span {
+    display: block; width: 150px;
+    background: linear-gradient(180deg, #f8d8ab 0%, #e08a4a 100%);
+    border-radius: 12px 12px 0 0;
+    box-shadow: 0 24px 60px rgba(36, 26, 43, 0.28);
+  }
+  .steps span:nth-child(1) { height: 88px; opacity: 0.60; }
+  .steps span:nth-child(2) { height: 164px; opacity: 0.70; }
+  .steps span:nth-child(3) { height: 240px; opacity: 0.80; }
+  .steps span:nth-child(4) { height: 316px; opacity: 0.90; }
+  .steps span:nth-child(5) { height: 390px; opacity: 1; }
+
+  .footer {
+    margin-top: auto;
+    font-family: "Inter", sans-serif; font-weight: 500;
+    font-size: 26px; line-height: 1.5;
+    color: #e6d7e2;
+    border-top: 2px solid rgba(251, 246, 238, 0.28);
+    padding-top: 44px;
+    max-width: 900px;
+  }
+</style>
+</head>
+<body>
+  <div class="grain"></div>
+  <div class="cover">
+    <div class="kicker">Ein Praxis-Ratgeber für Eltern</div>
+    <div class="rule"></div>
+    <h1><span>Was du sagst,</span><span>wenn dein Kind</span><span>nicht mehr zur</span><span>Schule geht</span></h1>
+    <div class="subtitle">15 Wort-für-Wort-Vorlagen für dein Kind, die Schule und das Amt – und der Stufenplan, der euch Schritt für Schritt zurück in den Schulalltag begleitet</div>
+    <div class="author">Von Katrin Kaiser</div>
+    <div class="steps" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
+    <div class="footer">1. Auflage 2026<br>Kein Therapieersatz. Keine Diagnose. Keine Rechtsberatung.</div>
+  </div>
+</body>
+</html>

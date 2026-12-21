@@ -1,0 +1,24 @@
+/* Reflowable EPUB-Stylesheet — „Was du sagst, wenn dein Kind nicht mehr zur Schule geht“
+   Design: Morgenlicht & Stufen — Pflaume, Apricot, warmes Papier. */
+
+body { font-family: Georgia, "Times New Roman", serif; line-height: 1.55; color: #2a2030; margin: 1.2em; }
+h1, h2, h3, h4 { font-family: Georgia, "Times New Roman", serif; color: #2a2030; line-height: 1.25; }
+h1 { font-size: 1.8em; margin: 1.6em 0 0.6em 0; padding-bottom: 0.25em; border-bottom: 2px solid #a8491f; page-break-before: always; }
+h1:first-of-type { page-break-before: avoid; }
+h2 { font-size: 1.35em; margin: 1.4em 0 0.4em 0; color: #a8491f; }
+h3 { font-size: 1.15em; margin: 1.1em 0 0.3em 0; }
+h4 { font-family: Arial, sans-serif; font-size: 0.82em; letter-spacing: 0.06em; text-transform: uppercase; color: #a8491f; margin: 1.2em 0 0.3em 0; }
+p { margin: 0 0 0.8em 0; orphans: 2; widows: 2; }
+ul, ol { margin: 0 0 0.9em 0; padding-left: 1.4em; }
+li { margin-bottom: 0.3em; }
+blockquote { margin: 1em 0; padding: 0.7em 0.9em; background: #f6ecdd; border-left: 4px solid #e08a4a; font-size: 0.95em; }
+blockquote.template { background: #fdf8ef; border: 1px solid #e2c9a5; border-left: 5px solid #e08a4a; font-style: italic; }
+blockquote.safety { background: #f8e7e1; border-left-color: #8a2f2f; }
+table { width: 100%; border-collapse: collapse; margin: 1em 0; font-family: Arial, sans-serif; font-size: 0.8em; }
+th, td { border: 1px solid #e0d2bd; padding: 0.35em 0.45em; text-align: left; vertical-align: top; }
+thead { background: #f1e3d3; }
+.toc { margin-bottom: 2em; }
+.toc .toc-part { font-family: Arial, sans-serif; font-weight: bold; color: #a8491f; margin: 1em 0 0.3em 0; }
+.toc ol { list-style: none; padding-left: 0; }
+.toc li { margin-bottom: 0.35em; }
+.toc a { color: #2a2030; text-decoration: none; }

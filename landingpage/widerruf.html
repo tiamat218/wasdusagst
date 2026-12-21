@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#241a2b">
+  <title>Widerruf — Was du sagst, wenn dein Kind nicht mehr zur Schule geht</title>
+  <meta name="description" content="Widerrufsbelehrung, elektronische Widerrufsfunktion und 30-Tage-Garantie.">
+  <link rel="canonical" href="https://wasdusagst.de/widerruf.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Widerruf — Was du sagst, wenn dein Kind nicht mehr zur Schule geht">
+  <meta property="og:description" content="Widerrufsbelehrung, elektronische Widerrufsfunktion und 30-Tage-Garantie.">
+  <meta property="og:image" content="https://wasdusagst.de/assets/img/og.png?v=6c3c7cd703">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="de_DE">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://wasdusagst.de/assets/img/og.png?v=6c3c7cd703">
+  <link rel="icon" href="assets/img/favicon.svg?v=6c3c7cd703" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/Fraunces-Variable-Latin.woff2?v=6c3c7cd703" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/Inter-Regular.woff2?v=6c3c7cd703" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/img/cover.png?v=6c3c7cd703" as="image" fetchpriority="high">
+  <link rel="stylesheet" href="assets/css/site.css?v=6c3c7cd703">
+  <script>document.documentElement.classList.add("js");</script>
+  
+</head>
+<body data-manychat-keyword="STUFEN">
+  <a class="skip-link" href="#main">Zum Inhalt springen</a>
+  <div class="progress" aria-hidden="true"><span data-progress></span></div>
+
+  <header class="site-header" data-header>
+    <div class="container site-header__inner">
+      <a class="brand" href="index.html" aria-label="Was du sagst — Startseite">
+        <svg class="brand__mark" viewBox="0 0 38 30" aria-hidden="true">
+          <rect x="0" y="22" width="6" height="8" rx="1.4" fill="#e08a4a" opacity=".55"/>
+          <rect x="8" y="17.5" width="6" height="12.5" rx="1.4" fill="#e08a4a" opacity=".68"/>
+          <rect x="16" y="13" width="6" height="17" rx="1.4" fill="#e08a4a" opacity=".82"/>
+          <rect x="24" y="8" width="6" height="22" rx="1.4" fill="#e08a4a"/>
+          <rect x="32" y="3" width="6" height="27" rx="1.4" fill="#a8491f"/>
+        </svg>
+        <span class="brand__name">Was du sagst<small>Praxis-Ratgeber für Eltern</small></span>
+      </a>
+      <nav class="site-nav" aria-label="Seiteninhalt">
+        <a href="index.html#stufenplan">Der Stufenplan</a>
+        <a href="index.html#vorlagen">Die 15 Vorlagen</a>
+        <a href="index.html#fuer-wen">Für wen</a>
+        <a href="index.html#fragen">Fragen</a>
+      </nav>
+      <a class="btn btn--small btn--primary" href="checkout.html" data-checkout data-track="cta_click" data-location="header">
+        29 € · Sofort lesen
+      </a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="legal">
+  <div class="container legal__inner">
+    <p class="eyebrow"><span class="eyebrow__line"></span>Rechtliches</p>
+    <h1>Widerrufsbelehrung &amp; 30-Tage-Garantie</h1>
+    <p class="legal__note">Entwurf. Vor der Veröffentlichung anwaltlich prüfen lassen. Stand: 2026-12-21.</p>
+
+    <div class="widerruf-form" id="widerruf-form">
+      <h2>Vertrag widerrufen</h2>
+      <p>Du kannst deinen Widerruf hier direkt elektronisch erklären (§ 356a BGB). Du bekommst sofort eine Bestätigung mit Inhalt, Datum und Uhrzeit — und, wenn du möchtest, zusätzlich per E-Mail.</p>
+      <form id="widerruf-form-el" novalidate>
+        <div class="field">
+          <label for="w-name">Name *</label>
+          <input id="w-name" name="name" type="text" required autocomplete="name">
+        </div>
+        <div class="field">
+          <label for="w-email">E-Mail-Adresse *</label>
+          <input id="w-email" name="email" type="email" required autocomplete="email">
+        </div>
+        <div class="field">
+          <label for="w-order">Bestellnummer (falls vorhanden)</label>
+          <input id="w-order" name="order_id" type="text">
+        </div>
+        <div class="field">
+          <label for="w-message">Nachricht (optional)</label>
+          <textarea id="w-message" name="message"></textarea>
+        </div>
+        <label class="checkbox">
+          <input type="checkbox" id="w-confirm" required>
+          <span>Ich widerrufe hiermit den Vertrag über „Was du sagst, wenn dein Kind nicht mehr zur Schule geht“. Mir ist bekannt, dass ich damit mein Widerrufsrecht ausübe.</span>
+        </label>
+        <div class="widerruf-error" id="widerruf-error" role="alert" hidden></div>
+        <button class="btn btn--primary" type="submit" id="w-submit">Widerruf bestätigen</button>
+        <p class="legal__note" style="margin:10px 0 0">Du kannst den Widerruf alternativ per E-Mail an <a href="mailto:katrin@wasdusagst.de">katrin@wasdusagst.de</a> erklären.</p>
+      </form>
+      <div class="widerruf-result" id="widerruf-result" hidden role="status" aria-live="polite"></div>
+    </div>
+
+    <h2>Widerrufsrecht</h2>
+    <p>
+      Du hast das Recht, binnen vierzehn Tagen ohne Angabe von Gründen diesen Vertrag
+      zu widerrufen. Die Widerrufsfrist beträgt vierzehn Tage ab dem Tag des
+      Vertragsschlusses.
+    </p>
+    <p>
+      Um dein Widerrufsrecht auszuüben, musst du uns mittels einer eindeutigen
+      Erklärung (z. B. per E-Mail oder über die elektronische Widerrufsfunktion oben)
+      über deinen Entschluss, diesen Vertrag zu widerrufen, informieren:
+    </p>
+    <p>
+      Devrim Cebe<br>
+      Wilhelmstr. 66, 63911 Klingenberg am Main<br>
+      E-Mail: <a href="mailto:katrin@wasdusagst.de">katrin@wasdusagst.de</a>
+    </p>
+    <p>
+      Du kannst dafür das beigefügte Muster-Widerrufsformular verwenden, das jedoch
+      nicht vorgeschrieben ist. Zur Wahrung der Widerrufsfrist reicht es aus, dass du
+      die Mitteilung über die Ausübung des Widerrufsrechts vor Ablauf der
+      Widerrufsfrist absendest.
+    </p>
+
+    <h2>Folgen des Widerrufs</h2>
+    <p>
+      Wenn du diesen Vertrag widerrufst, haben wir dir alle Zahlungen, die wir von dir
+      erhalten haben, unverzüglich und spätestens binnen vierzehn Tagen ab dem Tag
+      zurückzuzahlen, an dem die Mitteilung über deinen Widerruf bei uns eingegangen
+      ist. Für die Rückzahlung verwenden wir dasselbe Zahlungsmittel, das du bei der
+      ursprünglichen Transaktion eingesetzt hast; in keinem Fall werden dir wegen
+      dieser Rückzahlung Entgelte berechnet.
+    </p>
+
+    <h2>Besonderheit bei digitalen Inhalten</h2>
+    <p>
+      Bei digitalen Inhalten kann das Widerrufsrecht erlöschen, wenn wir mit der
+      Ausführung des Vertrags begonnen haben, nachdem du ausdrücklich zugestimmt hast
+      und deine Kenntnis davon bestätigt hast, dass du durch deine Zustimmung dein
+      Widerrufsrecht verlierst (§ 356 Abs. 6 BGB). Diese Zustimmung wird im Checkout
+      gesondert eingeholt. Ohne diese Zustimmung bleibt dein Widerrufsrecht bestehen.
+    </p>
+
+    <h2>Freiwillige 30-Tage-Geld-zurück-Garantie</h2>
+    <p>
+      Unabhängig vom gesetzlichen Widerrufsrecht geben wir dir eine freiwillige
+      30-Tage-Geld-zurück-Garantie. Wenn dir der Ratgeber nicht hilft,
+      schreib uns innerhalb von 30 Tagen nach dem Kauf eine E-Mail an
+      <a href="mailto:katrin@wasdusagst.de">katrin@wasdusagst.de</a>. Wir erstatten den
+      Kaufpreis ohne Nachfrage. Die gesetzlichen Rechte bleiben unberührt.
+    </p>
+
+    <h2>Muster-Widerrufsformular</h2>
+    <p>
+      Wenn du den Vertrag widerrufen willst, kannst du dieses Formular ausfüllen und
+      an uns zurücksenden:
+    </p>
+    <p>
+      An Devrim Cebe, Wilhelmstr. 66, 63911 Klingenberg am Main, E-Mail:
+      <a href="mailto:katrin@wasdusagst.de">katrin@wasdusagst.de</a>:<br><br>
+      Hiermit widerrufe ich den von mir abgeschlossenen Vertrag über den Kauf des
+      digitalen Ratgebers „Was du sagst, wenn dein Kind nicht mehr zur Schule geht“.<br>
+      Bestellt am: ______________________<br>
+      Name: ______________________<br>
+      Anschrift: ______________________<br>
+      Unterschrift (nur bei Mitteilung auf Papier): ______________________<br>
+      Datum: ______________________
+    </p>
+
+    <h2>Hinweis</h2>
+    <p>
+      Diese Widerrufsbelehrung ist ein Entwurf und ersetzt keine Rechtsberatung. Vor
+      der Veröffentlichung muss sie anwaltlich geprüft und an den tatsächlichen
+      Checkout-Prozess angepasst werden.
+    </p>
+  </div>
+</section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <p class="footer__brand">Was du sagst, wenn dein Kind nicht mehr zur Schule geht</p>
+          <p class="footer__tagline">15 Wort-für-Wort-Vorlagen für dein Kind, die Schule und das Amt – und der Stufenplan, der euch Schritt für Schritt zurück in den Schulalltag begleitet</p>
+          <p class="footer__small">Kein Therapieersatz. Keine Diagnose. Keine Rechtsberatung.</p>
+        </div>
+        <div>
+          <p class="footer__heading">Rechtliches</p>
+          <ul class="footer__links">
+            <li><a href="impressum.html">Impressum</a></li>
+            <li><a href="datenschutz.html">Datenschutz</a></li>
+            <li><a href="agb.html">AGB</a></li>
+            <li><a href="widerruf.html">Widerruf &amp; Garantie</a></li>
+            <li><a href="widerruf.html#widerruf-form">Vertrag widerrufen</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="footer__heading">Hilfe</p>
+          <ul class="footer__links">
+            <li><a href="index.html#fragen">Häufige Fragen</a></li>
+            <li><a href="index.html#angebot">Das Angebot</a></li>
+            <li><a href="mailto:katrin@wasdusagst.de">Kontakt</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>© 2026 Devrim Cebe. Alle Rechte vorbehalten.</p>
+        <p>Bei akuter Gefahr: 112 · Telefonseelsorge 0800 111 0 111 · Nummer gegen Kummer 116 111 · Österreich: Rat auf Draht 147 · Schweiz: Pro Juventute 147.</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="sticky-cta" data-sticky-cta hidden>
+    <div class="sticky-cta__price">
+      <strong>29 €</strong>
+      <span>PDF + EPUB + 15 Vorlagen</span>
+    </div>
+    <a class="btn btn--primary" href="checkout.html" data-checkout data-track="cta_click" data-location="sticky">
+      Jetzt sichern
+    </a>
+  </div>
+
+  <div class="toast" data-toast role="status" aria-live="polite" hidden></div>
+
+  <script src="assets/js/site.js?v=6c3c7cd703" defer></script>
+  <script src="assets/js/widerruf.js?v=6c3c7cd703" defer></script>
+</body>
+</html>
