@@ -72,11 +72,12 @@ python checkout/prepare_products.py
 ### Ablauf
 
 1. Checkout-Seite validiert die drei Pflicht-Einwilligungen.
-2. Server erstellt Stripe Checkout Session bzw. PayPal Order; Preis und
-   Metadaten kommen **serverseitig**.
-3. Stripe leitet auf `success.html?session_id=…` zurück; PayPal (PayPal-SDK-Button)
-   wird nach der Freigabe im Popup über `POST /api/checkout/paypal/capture` im Backend
-   captured und leitet auf `success.html?order_id=…` zurück.
+2. Der einzige Button der Seite heißt „Zahlungspflichtig bestellen“; der Server
+   erstellt die Stripe Checkout Session. Preis und Metadaten kommen **serverseitig**.
+3. Stripe Checkout zeigt die im Stripe-Dashboard aktivierten Zahlarten (Karte, Apple Pay,
+   Google Pay, PayPal u. a.; der letzte Button dort heißt auf Deutsch ebenfalls
+   „Zahlungspflichtig bestellen“) und leitet auf `success.html?session_id=…` zurück.
+   Die frühere PayPal-Orders-API (`/api/checkout/paypal*`) bleibt ungenutzt im Code.
 4. `GET /api/orders/verify` prüft die Zahlung beim Anbieter, liefert fünf
    signierte Download-Links und verschickt die Buchmail mit allen Links.
 5. `GET /api/download/{token}/{kind}` prüft Signatur und Ablauf und liefert die
@@ -106,8 +107,8 @@ PayPal-Webhook ist nicht nötig.
 | GET | `/api/health` | Status, konfigurierte Anbieter |
 | GET | `/api/config` | Preis, Währung, öffentliche Keys |
 | POST | `/api/checkout/stripe` | Stripe-Checkout-Session |
-| POST | `/api/checkout/paypal` | PayPal-Order |
-| POST | `/api/checkout/paypal/capture` | Capture nach Approval |
+| POST | `/api/checkout/paypal` | (ungenutzt) frühere PayPal-Orders-API |
+| POST | `/api/checkout/paypal/capture` | (ungenutzt) Capture der früheren PayPal-Integration |
 | GET | `/api/orders/verify?session_id=` | Stripe-Zahlung prüfen + Downloads |
 | GET | `/api/orders/verify?order_id=` | PayPal-Zahlung prüfen + Downloads |
 | GET | `/api/download/{token}/{kind}` | Datei, nur mit gültigem Token |
@@ -179,7 +180,7 @@ Buchmail ohne Anhänge und Stripe-Webhook-Idempotenz.
   familiäre Situation schließen lässt; im Checkout vorhanden.
 - **PAngV:** 24 € als Gesamtpreis ausweisen; USt-Wortlaut (Regelbesteuerung vs. § 19 UStG) mit Steuerberatung klären.
 - **§ 356a BGB:** elektronische Widerrufsfunktion auf `widerruf.html` (vorhanden, testen).
-- **§ 312j BGB:** Über beiden Buttons steht die Überschrift „Zahlungsart · Zahlungspflichtig bestellen“; links der Original-PayPal-Button (PayPal-SDK), rechts der Karten-Button „Karte · Apple Pay · Google Pay“. Hinweis: Nach EuGH C-249/21 (Fuhrmann-2) zählt nur der Wortlaut auf der Schaltfläche selbst — die Überschrift ist eine bewusste Entscheidung (Devrim, 2026-12-22), kein rechtssicherer Ersatz.
+- **§ 312j BGB:** Ein einziger Button „Zahlungspflichtig bestellen“ führt zum Stripe Checkout (dort auch PayPal; der Stripe-Bestellbutton heißt auf Deutsch ebenfalls „Zahlungspflichtig bestellen“). Kein separater PayPal-Button, keine Überschrift mehr.
 - **HWG:** keine Heilversprechen, keine Wirkgarantien.
 - **Steuer:** USt-IdNr., Rechnungsstellung, OSS/AT/CH klären.
 - **Refund:** 30-Tage-Garantie manuell über das Anbieter-Dashboard; Prozess

@@ -100,6 +100,15 @@
 - Hinweis dokumentiert (checkout/README.md): Nach EuGH C-249/21 zählt nur die Beschriftung der
   Schaltfläche selbst; die Überschrift reicht rechtlich nicht aus — bewusste Entscheidung.
 
+## 2026-12-22 — Checkout vereinfacht: ein Button „Zahlungspflichtig bestellen“ → Stripe
+
+- Auf Wunsch (Devrim): Überschrift, PayPal-Button und „oder“-Trenner entfernt. Übrig ist ein
+  einziger Button **„Zahlungspflichtig bestellen“** (mit Karten-Icon) → Stripe Checkout.
+  PayPal & Co. laufen über das Stripe-Dashboard (dort aktiviert).
+- `checkout.js` ohne PayPal-SDK/Popup-Code (nur noch Stripe), Mock-Panel nur mit Stripe-Button;
+  PayPal-CSS entfernt; `make_previews.py` ohne PayPal-Testrendering. Backend-PayPal-Endpunkte
+  bleiben ungenutzt liegen. 49/49 Tests grün; Website, Previews, REVIEW.html neu gebaut.
+
 ## Offen
 
 - [ ] Freigabe, Domain/E-Mail, Keys + Webhooks, anwaltliche Prüfung, Reels.
