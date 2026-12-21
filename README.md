@@ -41,7 +41,7 @@ Ein **Praxis-Ratgeber für Eltern** — kein Programm, kein Kurs, kein Workbook-
 | Notfallkarte | 1 Seite (Nummern DE/AT/CH, Red Flags, 4 Schritte bei Suizidalität) |
 | 7-Tage-Start | 2 Seiten (7 Tage + Tracker) |
 | Linter | **0 Sätze über 25 Wörter** |
-| Checkout-Tests | **49/49 grün** (Preis 24 €, 5 Produktdateien, Widerruf, Art.-9-Einwilligung) |
+| Checkout-Tests | **50/50 grün** (Preis 24 €, 5 Produktdateien, Widerruf, Art.-9-Einwilligung, PayPal-Redirect) |
 
 ## Buchstruktur
 
@@ -112,7 +112,7 @@ keine weißen Ränder; dezente Seitenzahlen unten mittig (ab Seite 2, ohne Cover
 - [ ] Domain/E-Mail final klären: Website/Impressum nennen `wasdusagst.de`, Deploy läuft über
       `nichtfrueherinsbett.de` (Vercel-Env `PUBLIC_BASE_URL`, `SMTP_FROM`, `SUPPORT_EMAIL`)
 - [ ] Anwaltliche Prüfung: HWG-Anwendbarkeit aufs E-Book, AI-Act-/Deepfake-Einordnung der Figur,
-      § 356a-Umsetzung, § 312j-Buttonbeschriftung (PayPal-Button!), AGB/Widerruf/Datenschutz,
+      § 356a-Umsetzung, § 312j-Buttonbeschriftung, AGB/Widerruf/Datenschutz,
       Umsatzsteuer-Wortlaut (§ 19 UStG?), DSFA, Drittland/DPF
 - [ ] Steuerstatus klären („inkl. MwSt.“ wurde bewusst nicht verwendet)
 - [ ] Reels/Hooks + ManyChat-Keyword `STUFEN` (später)

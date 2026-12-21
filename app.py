@@ -65,7 +65,8 @@ class CheckoutRequest(BaseModel):
 
 
 class CaptureRequest(BaseModel):
-    order_id: str
+    # Beim Redirect-Flow kommt der Käufer nur mit PayPals token zurück (kein order_id).
+    order_id: str | None = None
     paypal_order_id: str
 
 
@@ -325,7 +326,12 @@ def create_app(settings: Settings | None = None) -> FastAPI:
             raise _provider_failure(
                 exc, "PayPal konnte nicht gestartet werden. Bitte versuche es erneut oder zahle mit Karte."
             ) from exc
-        return {"order_id": order["id"], "paypal_order_id": order["id"], "mock": False}
+        return {
+            "order_id": order["id"],
+            "paypal_order_id": order["id"],
+            "approve_url": order.get("approve_url") or "",
+            "mock": False,
+        }
 
     @app.post("/api/checkout/paypal/capture")
     def capture_paypal(payload: CaptureRequest) -> dict[str, Any]:

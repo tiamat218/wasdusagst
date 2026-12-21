@@ -80,6 +80,17 @@
 - Previews rendern den PayPal-Button jetzt mit dem PayPal-Testschlüssel (gleiche Optionen wie
   `checkout.js`); Website, Previews, REVIEW.html neu gebaut; 49/49 Tests grün.
 
+## 2026-12-22 — PayPal: eigener Button mit „Zahlungspflichtig bestellen“ (Redirect-Flow)
+
+- Jetzt tragen **beide** Buttons „Zahlungspflichtig bestellen“: links der goldene PayPal-Button
+  (eigenes PayPal-Wordmark auf `#ffc439`, da das PayPal-SDK keine eigene Beschriftung erlaubt),
+  rechts der Karten-Button.
+- PayPal-Flow umgestellt: Server legt die Order mit `return_url`/`cancel_url` an und liefert die
+  `approve_url` aus den PayPal-Links; Klick leitet zu PayPal, Rückkehr auf `success.html?pp=1&token=…`
+  → Capture → `success.html?order_id=…` → Downloads. Kein PayPal-SDK mehr auf der Seite.
+- `checkout.js` (eigener PayPal-Handler), `success.js` (PayPal-Rückkehr), `app.py` (Capture auch
+  ohne `order_id`), `providers.py`. Ablauf im Browser mit Stub-API durchgespielt; **50/50 Tests grün**.
+
 ## Offen
 
 - [ ] Freigabe, Domain/E-Mail, Keys + Webhooks, anwaltliche Prüfung, Reels.

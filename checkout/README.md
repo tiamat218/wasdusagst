@@ -74,8 +74,10 @@ python checkout/prepare_products.py
 1. Checkout-Seite validiert die drei Pflicht-Einwilligungen.
 2. Server erstellt Stripe Checkout Session bzw. PayPal Order; Preis und
    Metadaten kommen **serverseitig**.
-3. Stripe leitet auf `success.html?session_id=…` zurück; PayPal wird im Backend
-   captured und leitet auf `success.html?order_id=…` zurück.
+3. Stripe leitet auf `success.html?session_id=…` zurück. PayPal ist ein eigener
+   Button mit „Zahlungspflichtig bestellen“ (Redirect-Flow): Server legt die Order an
+   und liefert die `approve_url`; PayPal führt den Käufer nach der Freigabe zurück auf
+   `success.html?pp=1&token=…` → `POST /api/checkout/paypal/capture` → `success.html?order_id=…`.
 4. `GET /api/orders/verify` prüft die Zahlung beim Anbieter, liefert fünf
    signierte Download-Links und verschickt die Buchmail mit allen Links.
 5. `GET /api/download/{token}/{kind}` prüft Signatur und Ablauf und liefert die
@@ -91,7 +93,7 @@ Links weiterhin an.
 an. Schließt der Kunde das Fenster direkt nach der Zahlung, sendet der Webhook
 die Mail als Fallback. In Stripe anlegen:
 
-- URL: `https://wasdusagst.de/webhooks/stripe`
+- URL: `https://nichtfrueherinsbett.de/webhooks/stripe`
 - Events: `checkout.session.completed`, `checkout.session.async_payment_succeeded`
 - Das Signing Secret als `STRIPE_WEBHOOK_SECRET` in Vercel eintragen.
 
@@ -105,7 +107,7 @@ PayPal-Webhook ist nicht nötig.
 | GET | `/api/health` | Status, konfigurierte Anbieter |
 | GET | `/api/config` | Preis, Währung, öffentliche Keys |
 | POST | `/api/checkout/stripe` | Stripe-Checkout-Session |
-| POST | `/api/checkout/paypal` | PayPal-Order |
+| POST | `/api/checkout/paypal` | PayPal-Order + `approve_url` (Redirect zu PayPal) |
 | POST | `/api/checkout/paypal/capture` | Capture nach Approval |
 | GET | `/api/orders/verify?session_id=` | Stripe-Zahlung prüfen + Downloads |
 | GET | `/api/orders/verify?order_id=` | PayPal-Zahlung prüfen + Downloads |
@@ -146,7 +148,7 @@ Tests:
 python -m unittest checkout.tests.test_checkout checkout.tests.test_serverless_app
 ```
 
-48 Tests (Stand 2026-12-21): Config/Preis, Einwilligungen, Stripe-/PayPal-Flows,
+50 Tests (Stand 2026-12-22): Config/Preis, Einwilligungen, Stripe-/PayPal-Flows (inkl. PayPal-Redirect: `return_url`/`cancel_url`, `approve_url`, Capture ohne `order_id`),
 Token-Signatur, Tampering, Download-Gating, PayPal-Fremdorder, Mock-Modus,
 Buchmail ohne Anhänge und Stripe-Webhook-Idempotenz.
 
@@ -178,7 +180,7 @@ Buchmail ohne Anhänge und Stripe-Webhook-Idempotenz.
   familiäre Situation schließen lässt; im Checkout vorhanden.
 - **PAngV:** 24 € als Gesamtpreis ausweisen; USt-Wortlaut (Regelbesteuerung vs. § 19 UStG) mit Steuerberatung klären.
 - **§ 356a BGB:** elektronische Widerrufsfunktion auf `widerruf.html` (vorhanden, testen).
-- **§ 312j BGB:** Button „zahlungspflichtig bestellen“ — der Karten-Button heißt „Karte · Apple Pay · Google Pay — Zahlungspflichtig bestellen“ und steht neben dem PayPal-Button (PayPal-Branding, Aufschrift nicht änderbar).
+- **§ 312j BGB:** Beide Buttons tragen „Zahlungspflichtig bestellen“ — links der goldene PayPal-Button (eigenes PayPal-Wordmark, Redirect zu PayPal), rechts der Karten-Button mit „Karte · Apple Pay · Google Pay“.
 - **HWG:** keine Heilversprechen, keine Wirkgarantien.
 - **Steuer:** USt-IdNr., Rechnungsstellung, OSS/AT/CH klären.
 - **Refund:** 30-Tage-Garantie manuell über das Anbieter-Dashboard; Prozess
