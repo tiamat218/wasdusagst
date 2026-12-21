@@ -60,7 +60,7 @@
       window.location.href = result.checkout_url;
     } catch (error) {
       stripeButton.disabled = false;
-      stripeButton.textContent = stripeButton.dataset.label || "Karte · Apple Pay · Google Pay";
+      stripeButton.textContent = stripeButton.dataset.label || "Zahlungspflichtig bestellen";
       showError(error.message);
       common.track("checkout_error", { provider: "stripe", message: error.message });
     }
@@ -194,6 +194,8 @@
     if (config.mock_mode) {
       mockPanel.hidden = false;
       stripeButton.hidden = true;
+      var stripeMethods = document.getElementById("stripe-methods");
+      if (stripeMethods) stripeMethods.hidden = true;
       if (paypalBlock) paypalBlock.hidden = true;
       if (paypalFallback) paypalFallback.hidden = true;
       document.getElementById("mock-stripe").addEventListener("click", function () {

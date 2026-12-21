@@ -4,12 +4,12 @@
    Schriften: Fraunces (Display), Inter (Text/UI). Kein Framework, kein Tracker.
    ========================================================================== */
 
-@font-face { font-family: "Inter"; src: url("../fonts/Inter-Regular.woff2?v=3057e4b7e3") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
-@font-face { font-family: "Inter"; src: url("../fonts/Inter-Medium.woff2?v=3057e4b7e3") format("woff2"); font-weight: 500; font-style: normal; font-display: swap; }
-@font-face { font-family: "Inter"; src: url("../fonts/Inter-SemiBold.woff2?v=3057e4b7e3") format("woff2"); font-weight: 600; font-style: normal; font-display: swap; }
-@font-face { font-family: "Inter"; src: url("../fonts/Inter-Bold.woff2?v=3057e4b7e3") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
-@font-face { font-family: "Fraunces"; src: url("../fonts/Fraunces-Variable-Latin.woff2?v=3057e4b7e3") format("woff2"); font-weight: 100 900; font-style: normal; font-display: swap; }
-@font-face { font-family: "Fraunces"; src: url("../fonts/Fraunces-Variable-Italic-Latin.woff2?v=3057e4b7e3") format("woff2"); font-weight: 100 900; font-style: italic; font-display: swap; }
+@font-face { font-family: "Inter"; src: url("../fonts/Inter-Regular.woff2?v=e26dd93783") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Inter"; src: url("../fonts/Inter-Medium.woff2?v=e26dd93783") format("woff2"); font-weight: 500; font-style: normal; font-display: swap; }
+@font-face { font-family: "Inter"; src: url("../fonts/Inter-SemiBold.woff2?v=e26dd93783") format("woff2"); font-weight: 600; font-style: normal; font-display: swap; }
+@font-face { font-family: "Inter"; src: url("../fonts/Inter-Bold.woff2?v=e26dd93783") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "Fraunces"; src: url("../fonts/Fraunces-Variable-Latin.woff2?v=e26dd93783") format("woff2"); font-weight: 100 900; font-style: normal; font-display: swap; }
+@font-face { font-family: "Fraunces"; src: url("../fonts/Fraunces-Variable-Italic-Latin.woff2?v=e26dd93783") format("woff2"); font-weight: 100 900; font-style: italic; font-display: swap; }
 
 :root {
   --ink: #241a2b;
@@ -511,6 +511,8 @@ h2.section-title { font-size: clamp(2rem, 3.6vw, 3rem); margin: 0 0 18px; }
 .payment-divider { display: flex; align-items: center; gap: 12px; color: var(--muted); font-size: 0.8rem; margin: 12px 0; }
 .payment-divider::before, .payment-divider::after { content: ""; height: 1px; background: var(--line); flex: 1; }
 .payment-stripe { gap: 10px; }
+.payment-submit-label { margin: 0 0 8px; font-size: 0.9rem; font-weight: 600; color: var(--ink); }
+.payment-methods { margin: 8px 0 0; text-align: center; font-size: 0.8rem; color: var(--muted); }
 .payment-hint { font-size: 0.85rem; color: var(--muted); }
 .mock-panel { border: 1px dashed var(--accent); border-radius: 14px; padding: 16px; margin-top: 12px; background: var(--paper-2); }
 .mock-panel p { font-size: 0.9rem; }

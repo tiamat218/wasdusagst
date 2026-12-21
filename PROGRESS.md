@@ -71,6 +71,13 @@
   Domain und die vorhandenen Stripe-/PayPal-/SMTP-Env-Variablen werden weiterverwendet. Checkout-Code
   ist strukturgleich mit der alten Seite (gleiche Routen, gleiche Env-Namen, gleiches `checkout.js`).
 
+## 2026-12-22 — § 312j: „Zahlungspflichtig bestellen“ auch beim PayPal-Weg
+
+- Checkout: Über dem PayPal-Button steht jetzt „Zahlungspflichtig bestellen“; der Stripe-Button heißt
+  exakt „Zahlungspflichtig bestellen“, die Zahlarten („Karte · Apple Pay · Google Pay“) stehen als
+  kleine Zeile darunter. Im Mock-Modus wird die Zeile mit ausgeblendet.
+- Website, Previews, REVIEW.html neu gebaut; 49/49 Tests grün.
+
 ## Offen
 
 - [ ] Freigabe, Domain/E-Mail, Keys + Webhooks, anwaltliche Prüfung, Reels.

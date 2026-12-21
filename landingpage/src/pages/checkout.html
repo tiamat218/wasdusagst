@@ -52,19 +52,21 @@
           <p class="payment-label">Zahlungsart</p>
 
           <div id="paypal-block">
+            <p class="payment-submit-label">Zahlungspflichtig bestellen</p>
             <div id="paypal-container" class="paypal-container" aria-label="Mit PayPal zahlen"></div>
             <div class="payment-divider" id="payment-divider"><span>oder</span></div>
           </div>
           <p class="payment-hint" id="paypal-fallback" hidden></p>
 
-          <button type="button" class="btn btn--dark btn--block payment-stripe" id="stripe-button" data-label="Zahlungspflichtig bestellen — Karte · Apple Pay · Google Pay">
+          <button type="button" class="btn btn--dark btn--block payment-stripe" id="stripe-button" data-label="Zahlungspflichtig bestellen">
             <svg class="payment-stripe__icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <rect x="2.5" y="5" width="19" height="14" rx="2.5"/>
               <path d="M2.5 9.5h19"/>
               <path d="M6 14.5h4"/>
             </svg>
-            <span>Zahlungspflichtig bestellen — Karte · Apple Pay · Google Pay</span>
+            <span>Zahlungspflichtig bestellen</span>
           </button>
+          <p class="payment-methods" id="stripe-methods">Karte · Apple Pay · Google Pay</p>
 
           <div id="mock-panel" class="mock-panel" hidden>
             <p><strong>Testmodus:</strong> Es wird keine echte Zahlung ausgelöst.</p>
