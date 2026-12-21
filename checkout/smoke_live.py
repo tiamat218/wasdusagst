@@ -1,4 +1,4 @@
-"""Live-Smoke-Test ohne Zahlung: python checkout/smoke_live.py [https://nichtfrueherinsbett.de]
+"""Live-Smoke-Test ohne Zahlung: python checkout/smoke_live.py [https://wasdusagst.de]
 
 Prüft, dass Stripe und PayPal Bestellungen anlegen UND wieder abrufen können (genau das
 braucht der Server nach jeder echten Zahlung), dass die Produktdateien im Deployment
@@ -17,7 +17,7 @@ import re
 import urllib.error
 import urllib.request
 
-BASE = (sys.argv[1] if len(sys.argv) > 1 else "https://nichtfrueherinsbett.de").rstrip("/")
+BASE = (sys.argv[1] if len(sys.argv) > 1 else "https://wasdusagst.de").rstrip("/")
 CONSENTS = {"consents": {"agb": True, "digital": True, "health": True}}
 failures: list[str] = []
 

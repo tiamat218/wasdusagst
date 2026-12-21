@@ -109,6 +109,15 @@
   PayPal-CSS entfernt; `make_previews.py` ohne PayPal-Testrendering. Backend-PayPal-Endpunkte
   bleiben ungenutzt liegen. 49/49 Tests grün; Website, Previews, REVIEW.html neu gebaut.
 
+## 2026-12-22 — Domain wasdusagst.de am Vercel-Projekt
+
+- `wasdusagst.de` und `www.wasdusagst.de` (308 → apex) als Produktions-Domains am bestehenden
+  Vercel-Projekt `nichtfrueherinsbett.de` hinzugefügt (dort liegen alle Keys; `nichtfrueherinsbett.de`
+  bleibt als Alias verbunden → Stripe-Webhook und alte Links laufen weiter).
+- Offen bis DNS (Namecheap): `A @ → 216.198.79.1`, `CNAME www → 1599e79a87d95e97.vercel-dns-017.com`.
+  Danach `PUBLIC_BASE_URL` in Vercel auf `https://wasdusagst.de` umstellen + Redeploy.
+- `smoke_live.py`, README und checkout/README auf `wasdusagst.de` umgestellt; Code/Doku gepusht.
+
 ## Offen
 
 - [ ] Freigabe, Domain/E-Mail, Keys + Webhooks, anwaltliche Prüfung, Reels.

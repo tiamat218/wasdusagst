@@ -25,7 +25,7 @@ Landingpage über `app.frontend()` vom CDN aus.
 
 | Variable | Wert / Zweck |
 |---|---|
-| `PUBLIC_BASE_URL` | `https://nichtfrueherinsbett.de` |
+| `PUBLIC_BASE_URL` | `https://wasdusagst.de` (Produktionsdomain; `nichtfrueherinsbett.de` bleibt als Alias verbunden) |
 | `WDS_PRICE_CENTS` | `2400` (24 €; Preis serverseitig, nie vom Browser. Das alte `PRICE_CENTS` aus dem Vorgängerprojekt wird bewusst ignoriert.) |
 | `CURRENCY` | `EUR` |
 | `GUARANTEE_DAYS` | `30` |
@@ -93,7 +93,7 @@ Links weiterhin an.
 an. Schließt der Kunde das Fenster direkt nach der Zahlung, sendet der Webhook
 die Mail als Fallback. In Stripe anlegen:
 
-- URL: `https://nichtfrueherinsbett.de/webhooks/stripe`
+- URL: `https://wasdusagst.de/webhooks/stripe` (die alte URL `https://nichtfrueherinsbett.de/webhooks/stripe` bleibt gültig, solange die alte Domain verbunden bleibt)
 - Events: `checkout.session.completed`, `checkout.session.async_payment_succeeded`
 - Das Signing Secret als `STRIPE_WEBHOOK_SECRET` in Vercel eintragen.
 

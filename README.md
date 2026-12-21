@@ -89,14 +89,16 @@ keine weißen Ränder; dezente Seitenzahlen unten mittig (ab Seite 2, ohne Cover
 ## Domain, E-Mail, Zahlung
 
 - **Deploy:** wird nach **`tiamat218/nichtfrueherinsbett.de`** (`main`) gepusht und läuft im
-  bestehenden Vercel-Projekt mit der Domain nichtfrueherinsbett.de — die vorhandenen Env-Variablen
-  (`STRIPE_*`, `PAYPAL_*`, `DOWNLOAD_SECRET`, `SMTP_*`, `PUBLIC_BASE_URL`) werden weiterverwendet.
-  Checkout-Code und `checkout.js` sind strukturgleich mit der alten Seite (gleiche Routen, gleiche
-  Env-Namen). Zweites Repo: `tiamat218/wasdusagst`.
-- Domain/E-Mail in der Website: `https://wasdusagst.de` / `katrin@wasdusagst.de` in
-  `landingpage/site.config.json`. Für eine andere Domain: `PUBLIC_BASE_URL` und Stripe-Webhook-URL
-  (`/webhooks/stripe`) in Vercel umstellen; `checkout/smoke_live.py` prüft standardmäßig
-  `https://nichtfrueherinsbett.de`.
+  bestehenden Vercel-Projekt `nichtfrueherinsbett.de` (`prj_A6QmGeVrx5tpbeWEXTRwSUuUkJXi`) — dort
+  liegen alle Env-Variablen (`STRIPE_*`, `PAYPAL_*`, `DOWNLOAD_SECRET`, `SMTP_*`, `PUBLIC_BASE_URL`).
+  Zweites Repo: `tiamat218/wasdusagst` (das dortige Vercel-Projekt `wasdusagst` ist ungenutzt).
+- **Domain:** `wasdusagst.de` (apex) und `www.wasdusagst.de` (308 → apex) hängen als
+  Produktions-Domains am Projekt. DNS (Namecheap): `A @ → 216.198.79.1`,
+  `CNAME www → 1599e79a87d95e97.vercel-dns-017.com`. `nichtfrueherinsbett.de` bleibt als Alias
+  verbunden, damit alte Links und der Stripe-Webhook weiterlaufen.
+- **PUBLIC_BASE_URL** in Vercel: `https://wasdusagst.de` (steuert Stripe-Erfolgs-/Abbruch-URLs und
+  Download-Links). Die Website nennt bereits überall `wasdusagst.de` (`site.config.json`, Canonical,
+  E-Mail `katrin@wasdusagst.de`); `checkout/smoke_live.py` prüft standardmäßig `https://wasdusagst.de`.
 - **Preis:** **24 €** = 2400 Cent. `checkout/config.py` liest `WDS_PRICE_CENTS` (Standard 2400) — das
   alte `PRICE_CENTS` (2800) aus dem Vorgängerprojekt in Vercel wird bewusst ignoriert.
 - **§ 356a BGB** — elektronische Widerrufsfunktion: `landingpage/widerruf.html#widerruf-form`
@@ -109,8 +111,8 @@ keine weißen Ränder; dezente Seitenzahlen unten mittig (ab Seite 2, ohne Cover
 ## Offen (vor Livegang)
 
 - [ ] Freigabe Titel/Positionierung/Persona (Katrin Kaiser als KI-Figur) — `research/08_synthesis/KONZEPT.md`
-- [ ] Domain/E-Mail final klären: Website/Impressum nennen `wasdusagst.de`, Deploy läuft über
-      `nichtfrueherinsbett.de` (Vercel-Env `PUBLIC_BASE_URL`, `SMTP_FROM`, `SUPPORT_EMAIL`)
+- [ ] Postfach/Weiterleitung für `katrin@wasdusagst.de` einrichten; `SMTP_FROM`/`SUPPORT_EMAIL` in
+      Vercel ggf. auf die neue Adresse umstellen (alte Werte funktionieren weiter)
 - [ ] Anwaltliche Prüfung: HWG-Anwendbarkeit aufs E-Book, AI-Act-/Deepfake-Einordnung der Figur,
       § 356a-Umsetzung, § 312j-Buttonbeschriftung, AGB/Widerruf/Datenschutz,
       Umsatzsteuer-Wortlaut (§ 19 UStG?), DSFA, Drittland/DPF
