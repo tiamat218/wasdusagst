@@ -91,6 +91,15 @@
 - `checkout.js` (eigener PayPal-Handler), `success.js` (PayPal-Rückkehr), `app.py` (Capture auch
   ohne `order_id`), `providers.py`. Ablauf im Browser mit Stub-API durchgespielt; **50/50 Tests grün**.
 
+## 2026-12-22 — Checkout zurück auf PayPal-Original-Button + Überschrift
+
+- Auf Wunsch (Devrim): PayPal-Original-Button (PayPal-SDK, Popup) wieder drin; Karten-Button
+  „Karte · Apple Pay · Google Play“ einzeilig daneben; darüber die Überschrift
+  **„Zahlungsart · Zahlungspflichtig bestellen“**.
+- Redirect-Flow (eigener PayPal-Button, `approve_url`, `return_url`) wieder entfernt; 49/49 Tests grün.
+- Hinweis dokumentiert (checkout/README.md): Nach EuGH C-249/21 zählt nur die Beschriftung der
+  Schaltfläche selbst; die Überschrift reicht rechtlich nicht aus — bewusste Entscheidung.
+
 ## Offen
 
 - [ ] Freigabe, Domain/E-Mail, Keys + Webhooks, anwaltliche Prüfung, Reels.

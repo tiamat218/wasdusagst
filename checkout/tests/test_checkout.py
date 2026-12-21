@@ -288,16 +288,7 @@ class ProviderPayloadTests(unittest.TestCase):
         provider = PayPalProvider(self.settings())
         order = {"id": "ORD-2", "email": "a@b.de"}
         token = Response({"access_token": "tok", "expires_in": 3000})
-        created = Response(
-            {
-                "id": "PAY-2",
-                "status": "CREATED",
-                "links": [
-                    {"rel": "self", "href": "https://api-m.sandbox.paypal.com/v2/checkout/orders/PAY-2"},
-                    {"rel": "approve", "href": "https://www.sandbox.paypal.com/checkoutnow?token=PAY-2"},
-                ],
-            }
-        )
+        created = Response({"id": "PAY-2", "status": "CREATED"})
         captured = Response(
             {
                 "id": "PAY-2",
@@ -310,11 +301,7 @@ class ProviderPayloadTests(unittest.TestCase):
         with patch("checkout.providers.httpx.post", side_effect=[token, created]) as post:
             result = provider.create_order(order)
         self.assertEqual(result["id"], "PAY-2")
-        self.assertEqual(result["approve_url"], "https://www.sandbox.paypal.com/checkoutnow?token=PAY-2")
         payload = post.call_args_list[1].kwargs["json"]
-        context = payload["application_context"]
-        self.assertEqual(context["return_url"], "https://example.test/success.html?pp=1")
-        self.assertEqual(context["cancel_url"], "https://example.test/checkout.html?canceled=1")
         self.assertEqual(payload["purchase_units"][0]["custom_id"], "ORD-2")
         self.assertEqual(payload["purchase_units"][0]["amount"]["value"], "24.00")
         with patch("checkout.providers.httpx.post", side_effect=[captured]):

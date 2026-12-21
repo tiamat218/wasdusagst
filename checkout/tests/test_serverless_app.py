@@ -164,36 +164,11 @@ class ServerlessCheckoutTests(unittest.TestCase):
         with patch.object(
             PayPalProvider,
             "create_order",
-            return_value={
-                "id": "PAYPAL-9",
-                "status": "CREATED",
-                "approve_url": "https://www.sandbox.paypal.com/checkoutnow?token=PAYPAL-9",
-            },
+            return_value={"id": "PAYPAL-9", "status": "CREATED"},
         ):
             response = self.client.post("/api/checkout/paypal", json={"consents": CONSENTS})
         self.assertEqual(response.status_code, 200)
         self.assertEqual(response.json()["paypal_order_id"], "PAYPAL-9")
-        self.assertEqual(
-            response.json()["approve_url"],
-            "https://www.sandbox.paypal.com/checkoutnow?token=PAYPAL-9",
-        )
-
-    def test_paypal_capture_works_without_order_id(self) -> None:
-        """Redirect-Flow: success.html kennt nur PayPals token, nicht unsere Referenz."""
-        capture = {
-            "id": "CAP-1",
-            "status": "COMPLETED",
-            "raw": {
-                "payer": {"email_address": "k@example.com"},
-                "purchase_units": [{"custom_id": "WDS-C111-x"}],
-            },
-        }
-        with patch.object(PayPalProvider, "capture_order", return_value=capture):
-            response = self.client.post(
-                "/api/checkout/paypal/capture", json={"paypal_order_id": "PAYPAL-5"}
-            )
-        self.assertEqual(response.status_code, 200)
-        self.assertEqual(response.json()["redirect"], "/success.html?order_id=PAYPAL-5")
 
     def test_verify_stripe_paid(self) -> None:
         paid = {

@@ -12,11 +12,13 @@
   var health = document.getElementById("consent-health");
   var stripeButton = document.getElementById("stripe-button");
   var paypalBlock = document.getElementById("paypal-block");
-  var paypalButton = document.getElementById("paypal-button");
-  var paypalButtonHtml = paypalButton ? paypalButton.innerHTML : "";
+  var paypalContainer = document.getElementById("paypal-container");
+  var paypalFallback = document.getElementById("paypal-fallback");
   var errorBox = document.getElementById("checkout-error");
   var mockPanel = document.getElementById("mock-panel");
   var config = null;
+  var paypalOrderId = null;
+  var paypalOrderRef = null;
 
   var CONSENT_ERROR = "Bitte setze alle drei Haken, bevor du zahlst.";
 
@@ -64,30 +66,91 @@
     }
   }
 
-  async function startPayPal() {
-    if (!formValid()) {
-      showError(CONSENT_ERROR);
+  async function createPayPalOrder() {
+    clearError();
+    var result = await common.api("/api/checkout/paypal", {
+      method: "POST",
+      body: JSON.stringify(payload()),
+    });
+    paypalOrderRef = result.order_id;
+    paypalOrderId = result.paypal_order_id;
+    common.track("checkout_start", { provider: "paypal", order_id: result.order_id });
+    return result.paypal_order_id;
+  }
+
+  async function capturePayPalOrder() {
+    var result;
+    try {
+      result = await common.api("/api/checkout/paypal/capture", {
+        method: "POST",
+        body: JSON.stringify({
+          order_id: paypalOrderRef,
+          paypal_order_id: paypalOrderId,
+        }),
+      });
+    } catch (error) {
+      // Bestellnummer mitgeben, damit ein evtl. abgebuchter Betrag sofort zuzuordnen ist.
+      throw new Error(error.message + " (Bestellnummer: " + paypalOrderId + ")");
+    }
+    window.location.href = result.redirect || "/success.html?order_id=" + paypalOrderRef;
+  }
+
+  function paypalUnavailable(message, showMessage) {
+    if (paypalBlock) paypalBlock.hidden = true;
+    if (paypalFallback) {
+      paypalFallback.hidden = !showMessage;
+      paypalFallback.textContent = showMessage ? message : "";
+    }
+  }
+
+  function loadPayPal(clientId) {
+    if (!clientId) {
+      paypalUnavailable("", false);
       return;
     }
-    clearError();
-    paypalButton.disabled = true;
-    paypalButton.textContent = "Weiterleitung zu PayPal …";
-    try {
-      var result = await common.api("/api/checkout/paypal", {
-        method: "POST",
-        body: JSON.stringify(payload()),
-      });
-      common.track("checkout_start", { provider: "paypal", order_id: result.order_id });
-      if (!result.approve_url) {
-        throw new Error("PayPal konnte nicht gestartet werden. Bitte versuche es erneut oder zahle mit Karte.");
+    var script = document.createElement("script");
+    script.src =
+      "https://www.paypal.com/sdk/js?client-id=" +
+      encodeURIComponent(clientId) +
+      "&currency=EUR&intent=capture&locale=de_DE&components=buttons&disable-funding=card,credit,paylater";
+    script.onload = function () {
+      if (!window.paypal) {
+        paypalUnavailable("PayPal konnte nicht geladen werden. Zahlung mit Karte funktioniert.", true);
+        return;
       }
-      window.location.href = result.approve_url;
-    } catch (error) {
-      paypalButton.disabled = false;
-      paypalButton.innerHTML = paypalButtonHtml;
-      showError(error.message);
-      common.track("checkout_error", { provider: "paypal", message: error.message });
-    }
+      window.paypal
+        .Buttons({
+          fundingSource: window.paypal.FUNDING.PAYPAL,
+          style: { shape: "pill", color: "gold", layout: "vertical", label: "paypal", height: 48, tagline: false },
+          // Validate before the PayPal window opens, so customers never see an empty popup.
+          onClick: function (data, actions) {
+            if (!formValid()) {
+              showError(CONSENT_ERROR);
+              return actions.reject();
+            }
+            clearError();
+            return actions.resolve();
+          },
+          createOrder: function () {
+            return createPayPalOrder();
+          },
+          onApprove: function () {
+            return capturePayPalOrder();
+          },
+          onCancel: function () {
+            common.track("checkout_cancel", { provider: "paypal" });
+          },
+          onError: function (error) {
+            showError("PayPal-Zahlung fehlgeschlagen: " + (error && error.message ? error.message : "Unbekannter Fehler."));
+            common.track("checkout_error", { provider: "paypal" });
+          },
+        })
+        .render("#paypal-container");
+    };
+    script.onerror = function () {
+      paypalUnavailable("PayPal konnte nicht geladen werden. Zahlung mit Karte funktioniert.", true);
+    };
+    document.head.appendChild(script);
   }
 
   async function mockCheckout(provider) {
@@ -132,6 +195,7 @@
       mockPanel.hidden = false;
       stripeButton.hidden = true;
       if (paypalBlock) paypalBlock.hidden = true;
+      if (paypalFallback) paypalFallback.hidden = true;
       document.getElementById("mock-stripe").addEventListener("click", function () {
         mockCheckout("stripe");
       });
@@ -141,11 +205,7 @@
       return;
     }
     stripeButton.addEventListener("click", startStripe);
-    if (config.paypal_client_id && paypalButton) {
-      paypalButton.addEventListener("click", startPayPal);
-    } else if (paypalBlock) {
-      paypalBlock.hidden = true;
-    }
+    loadPayPal(config.paypal_client_id);
   }
 
   if (form) init();

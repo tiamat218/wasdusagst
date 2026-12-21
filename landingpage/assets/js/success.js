@@ -6,7 +6,6 @@
   var params = new URLSearchParams(window.location.search);
   var orderId = params.get("order_id");
   var sessionId = params.get("session_id");
-  var paypalReturn = params.get("pp") === "1" ? params.get("token") : null;
   var title = document.getElementById("success-title");
   var lead = document.getElementById("success-lead");
   var downloads = document.getElementById("downloads");
@@ -41,18 +40,6 @@
     common.track("purchase", { order_id: order.id, value: order.amount, currency: order.currency });
   }
 
-  async function capturePayPalReturn() {
-    try {
-      var result = await common.api("/api/checkout/paypal/capture", {
-        method: "POST",
-        body: JSON.stringify({ paypal_order_id: paypalReturn }),
-      });
-      window.location.replace(result.redirect || "/success.html?order_id=" + encodeURIComponent(paypalReturn));
-    } catch (error) {
-      showError(error.message + " (Bestellnummer: " + paypalReturn + ")");
-    }
-  }
-
   async function verify() {
     if (!orderId && !sessionId) {
       showError("Keine Bestellung gefunden.");
@@ -84,11 +71,5 @@
     }
   }
 
-  if (title) {
-    if (paypalReturn) {
-      capturePayPalReturn();
-    } else {
-      verify();
-    }
-  }
+  if (title) verify();
 })();

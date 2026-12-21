@@ -181,7 +181,24 @@ def web_screens() -> None:
             "if(h){h.style.position='static';}"
             "window.scrollTo(0,0);})()"
         )
-        time.sleep(0.3)
+        # PayPal-Button fürs Vorschaubild mit dem PayPal-Testschlüssel rendern
+        # (gleiche Optionen wie checkout.js); ohne Netz bleibt der Platz leer.
+        cdp.js(
+            "new Promise((resolve)=>{const s=document.createElement('script');"
+            "s.src='https://www.paypal.com/sdk/js?client-id=test&currency=EUR&intent=capture&locale=de_DE&components=buttons&disable-funding=card,credit,paylater';"
+            "s.onload=()=>{try{window.paypal.Buttons({fundingSource:window.paypal.FUNDING.PAYPAL,"
+            "style:{shape:'pill',color:'gold',layout:'vertical',label:'paypal',height:48,tagline:false}}).render('#paypal-container');resolve('ok');}"
+            "catch(e){resolve('err');}};"
+            "s.onerror=()=>resolve('offline');"
+            "setTimeout(()=>resolve('timeout'),6000);"
+            "document.head.appendChild(s);})",
+            await_promise=True,
+        )
+        for _ in range(30):
+            if cdp.js("!!document.querySelector('#paypal-container iframe')"):
+                break
+            time.sleep(0.3)
+        time.sleep(1.5)
         cdp.clip(OUT / "web-checkout.png", 0, 0, 1200, 1180)
         cdp.setup(1200, 900, False, 1)
         cdp.goto((ROOT / "landingpage" / "widerruf.html").as_uri(), wait=2.0)

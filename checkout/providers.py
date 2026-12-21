@@ -175,10 +175,6 @@ class PayPalProvider:
                 "locale": "de-DE",
                 "shipping_preference": "NO_SHIPPING",
                 "user_action": "PAY_NOW",
-                # Eigener Button (Redirect-Flow): nach der Freigabe schickt PayPal den
-                # Käufer mit ?token=…&PayerID=… auf success.html zurück.
-                "return_url": f"{self.settings.base_url}/success.html?pp=1",
-                "cancel_url": f"{self.settings.base_url}/checkout.html?canceled=1",
             },
         }
         try:
@@ -192,12 +188,7 @@ class PayPalProvider:
         except httpx.HTTPError as exc:
             raise ProviderError(f"PayPal-Order fehlgeschlagen: {exc}") from exc
         payload = response.json()
-        approve_url = ""
-        for link in payload.get("links") or []:
-            if link.get("rel") == "approve":
-                approve_url = link.get("href") or ""
-                break
-        return {"id": payload["id"], "status": payload.get("status"), "approve_url": approve_url}
+        return {"id": payload["id"], "status": payload.get("status")}
 
     def capture_order(self, paypal_order_id: str) -> dict[str, Any]:
         try:

@@ -41,7 +41,7 @@ Ein **Praxis-Ratgeber für Eltern** — kein Programm, kein Kurs, kein Workbook-
 | Notfallkarte | 1 Seite (Nummern DE/AT/CH, Red Flags, 4 Schritte bei Suizidalität) |
 | 7-Tage-Start | 2 Seiten (7 Tage + Tracker) |
 | Linter | **0 Sätze über 25 Wörter** |
-| Checkout-Tests | **50/50 grün** (Preis 24 €, 5 Produktdateien, Widerruf, Art.-9-Einwilligung, PayPal-Redirect) |
+| Checkout-Tests | **49/49 grün** (Preis 24 €, 5 Produktdateien, Widerruf, Art.-9-Einwilligung) |
 
 ## Buchstruktur
 
