@@ -114,8 +114,13 @@
 - `wasdusagst.de` und `www.wasdusagst.de` (308 → apex) als Produktions-Domains am bestehenden
   Vercel-Projekt `nichtfrueherinsbett.de` hinzugefügt (dort liegen alle Keys; `nichtfrueherinsbett.de`
   bleibt als Alias verbunden → Stripe-Webhook und alte Links laufen weiter).
-- Offen bis DNS (Namecheap): `A @ → 216.198.79.1`, `CNAME www → 1599e79a87d95e97.vercel-dns-017.com`.
-  Danach `PUBLIC_BASE_URL` in Vercel auf `https://wasdusagst.de` umstellen + Redeploy.
+- DNS (Namecheap) eingetragen: `A @ → 216.198.79.1`, `CNAME www → 1599e79a87d95e97.vercel-dns-017.com`;
+  Vercel meldet `configuredBy: A/CNAME`, `misconfigured: false`.
+- `PUBLIC_BASE_URL` in Vercel auf `https://wasdusagst.de` umgestellt + Redeploy
+  (`dpl_7GtdAVgPBrob2SaYjkecVx2NSCvX`, READY). Live geprüft: `https://wasdusagst.de` 200,
+  `www.wasdusagst.de` 308 → apex, alte Domain weiter 200, `/api/health`: price 24.00, base_url
+  `https://wasdusagst.de`, stripe/paypal/downloads/email/files true; `smoke_live.py https://wasdusagst.de`
+  → **ALLES OK**.
 - `smoke_live.py`, README und checkout/README auf `wasdusagst.de` umgestellt; Code/Doku gepusht.
 
 ## Offen
