@@ -194,8 +194,6 @@
     if (config.mock_mode) {
       mockPanel.hidden = false;
       stripeButton.hidden = true;
-      var stripeMethods = document.getElementById("stripe-methods");
-      if (stripeMethods) stripeMethods.hidden = true;
       if (paypalBlock) paypalBlock.hidden = true;
       if (paypalFallback) paypalFallback.hidden = true;
       document.getElementById("mock-stripe").addEventListener("click", function () {

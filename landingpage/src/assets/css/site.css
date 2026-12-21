@@ -11,6 +11,8 @@
 @font-face { font-family: "Fraunces"; src: url("../fonts/Fraunces-Variable-Latin.woff2") format("woff2"); font-weight: 100 900; font-style: normal; font-display: swap; }
 @font-face { font-family: "Fraunces"; src: url("../fonts/Fraunces-Variable-Italic-Latin.woff2") format("woff2"); font-weight: 100 900; font-style: italic; font-display: swap; }
 
+[hidden] { display: none !important; }
+
 :root {
   --ink: #241a2b;
   --ink-2: #3c2c47;
@@ -510,9 +512,18 @@ h2.section-title { font-size: clamp(2rem, 3.6vw, 3rem); margin: 0 0 18px; }
 .paypal-container { min-height: 46px; }
 .payment-divider { display: flex; align-items: center; gap: 12px; color: var(--muted); font-size: 0.8rem; margin: 12px 0; }
 .payment-divider::before, .payment-divider::after { content: ""; height: 1px; background: var(--line); flex: 1; }
-.payment-stripe { gap: 10px; }
-.payment-submit-label { margin: 0 0 8px; font-size: 0.9rem; font-weight: 600; color: var(--ink); }
-.payment-methods { margin: 8px 0 0; text-align: center; font-size: 0.8rem; color: var(--muted); }
+.payment-row { display: block; }
+.payment-stripe { gap: 9px; padding: 13px 18px; font-size: 0.96rem; line-height: 1.25; }
+.payment-stripe strong { font-weight: 700; }
+@media (min-width: 681px) {
+  .payment-row { display: flex; align-items: stretch; gap: 8px; }
+  .payment-row #paypal-block { flex: 1 1 0; min-width: 0; display: flex; align-items: center; gap: 8px; }
+  .payment-row #paypal-container { flex: 1 1 0; min-width: 0; display: flex; align-items: center; }
+  .payment-row #paypal-container > div { width: 100%; }
+  .payment-row #stripe-button { flex: 1 1 0; min-width: 0; }
+  .payment-row .payment-divider { flex-direction: column; gap: 4px; margin: 0; align-self: stretch; }
+  .payment-row .payment-divider::before, .payment-row .payment-divider::after { width: 1px; height: auto; }
+}
 .payment-hint { font-size: 0.85rem; color: var(--muted); }
 .mock-panel { border: 1px dashed var(--accent); border-radius: 14px; padding: 16px; margin-top: 12px; background: var(--paper-2); }
 .mock-panel p { font-size: 0.9rem; }

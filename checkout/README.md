@@ -178,7 +178,7 @@ Buchmail ohne Anhänge und Stripe-Webhook-Idempotenz.
   familiäre Situation schließen lässt; im Checkout vorhanden.
 - **PAngV:** 24 € als Gesamtpreis ausweisen; USt-Wortlaut (Regelbesteuerung vs. § 19 UStG) mit Steuerberatung klären.
 - **§ 356a BGB:** elektronische Widerrufsfunktion auf `widerruf.html` (vorhanden, testen).
-- **§ 312j BGB:** Button „zahlungspflichtig bestellen“ — Stripe-Button trägt genau diesen Wortlaut; über dem PayPal-Button steht dieselbe Zeile (der PayPal-Button selbst ist PayPal-Branding).
+- **§ 312j BGB:** Button „zahlungspflichtig bestellen“ — der Karten-Button heißt „Karte · Apple Pay · Google Pay — Zahlungspflichtig bestellen“ und steht neben dem PayPal-Button (PayPal-Branding, Aufschrift nicht änderbar).
 - **HWG:** keine Heilversprechen, keine Wirkgarantien.
 - **Steuer:** USt-IdNr., Rechnungsstellung, OSS/AT/CH klären.
 - **Refund:** 30-Tage-Garantie manuell über das Anbieter-Dashboard; Prozess
