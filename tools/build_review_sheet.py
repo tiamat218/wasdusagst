@@ -215,7 +215,7 @@ def main() -> None:
       <div class="stat"><strong>96</strong><span>Seiten PDF</span></div>
       <div class="stat"><strong>15</strong><span>Wort-für-Wort-Vorlagen</span></div>
       <div class="stat"><strong>12</strong><span>Kapitel in 4 Teilen</span></div>
-      <div class="stat"><strong>29 €</strong><span>Preis · 30 Tage Garantie</span></div>
+      <div class="stat"><strong>24 €</strong><span>Preis · 30 Tage Garantie</span></div>
       <div class="stat"><strong>0</strong><span>epubcheck-Fehler · 48/48 Tests</span></div>
     </div>
   </div>
@@ -300,7 +300,7 @@ def main() -> None:
     <ul class="todo">
       <li><strong>Freigabe:</strong> Titel „Was du sagst, wenn dein Kind nicht mehr zur Schule geht“, Positionierung T2, Katrin Kaiser als KI-Figur.</li>
       <li><strong>Domain &amp; E-Mail:</strong> neue Domain eintragen (Platzhalter: https://wasdusagst.de, katrin@wasdusagst.de) → landingpage/site.config.json + checkout/.env.</li>
-      <li><strong>Zahlung:</strong> Stripe-/PayPal-Keys + Webhook-URLs auf die neue Domain umstellen (Technik aus Insomnie übernommen; Preis 29 €, 5 Produktdateien).</li>
+      <li><strong>Zahlung:</strong> Stripe-/PayPal-Keys + Webhook-URLs auf die neue Domain umstellen (Technik aus Insomnie übernommen; Preis 24 €, 5 Produktdateien).</li>
       <li><strong>Recht:</strong> Entwürfe anwaltlich prüfen lassen (HWG, AI Act/Figur, § 356a, § 312j, AGB/Widerruf/Datenschutz, Umsatzsteuer).</li>
       <li><strong>Leseprobe:</strong> liegt als PDF in dist/ — bewusst nicht auf der Landingpage.</li>
       <li><strong>Danach:</strong> Reels/Hooks + ManyChat-Keyword STUFEN.</li>

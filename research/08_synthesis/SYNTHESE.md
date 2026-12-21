@@ -44,7 +44,7 @@
 8. **Die Evidenz ist klein–mittel, heterogen, mit Transferlücke.** Kein RCT zu einem
    Eltern-Selbsthilfe-Ebook bei Schulverweigerung. Also: nie Heilversprechen, nie
    „evidenzbasiert", sondern ehrlich „Was die Forschung weiß — und was nicht". (03)
-9. **Der Preis: 29 € einmalig** für das Komplettpaket (Buch PDF + EPUB, 15 Vorlagen zum
+9. **Der Preis: 24 € einmalig** für das Komplettpaket (Buch PDF + EPUB, 15 Vorlagen zum
    Ausdrucken, Notfallkarte, 7-Tage-Start), 30 Tage Geld zurück. Kategorie: Bücher 15–25 €,
    Kurse 100–149 €, Coaching 120 €/Stunde. Dazwischen liegt die „tote Zone" 29–79 €. (02, 04, 06)
 10. **Verkauft wird über Story und Reels, nicht über Such-Intent.** „Schulangst buch" wird nicht
@@ -202,7 +202,7 @@ Jugendamt Verfolger vs. Retter; „Schulverweigerung" Suchwort vs. Reizwort.
 > **„Was du sagst, wenn dein Kind nicht mehr zur Schule geht"** — der Praxis-Ratgeber für Eltern
 > von Teenagern (12–17), die im Alleinkampf mit Schule, Vorwürfen und Behörden feststecken:
 > 15 Wort-für-Wort-Vorlagen für Kind, Schule und Amt + der Stufenplan (Druck raus · Worte finden ·
-> Stufen gehen). 29 € einmalig, 30 Tage Geld-zurück, sofort per E-Mail als PDF + EPUB.
+> Stufen gehen). 24 € einmalig, 30 Tage Geld-zurück, sofort per E-Mail als PDF + EPUB.
 
 ### 4.2 Offer-Architektur (Launch)
 
@@ -215,9 +215,8 @@ Jugendamt Verfolger vs. Retter; „Schulverweigerung" Suchwort vs. Reizwort.
 | **Garantie** | 30 Tage Geld zurück, formlos per E-Mail | Risk Reversal |
 | **Leseprobe** | erste Kapitel, kostenlos — **nicht auf der Landingpage verlinkt** (Nutzerregel); nur im DM/auf Nachfrage | Reziprozität |
 
-**Preis:** **29 €** einmalig (regulär; verbindlich konfiguriert in `site.config.json` + Checkout).
-Kein Abo, keine Upsell-Kette, kein künstlicher Streichpreis. Testplan: 24 € vs. 29 € nach
-Validierung.
+**Preis:** **24 €** einmalig (verbindlich konfiguriert in `site.config.json` + Checkout; am 2026-12-21 von 29 € auf 24 € gesetzt).
+Kein Abo, keine Upsell-Kette, kein künstlicher Streichpreis.
 
 **Anker (sparsam, nicht im Hero):** Kurs 99,99–149 €, Coaching 120 €/Stunde / 330 €/3 Sitzungen
 (Quelle 02). Keine Coaching-Vergleiche im Hero (Lehre aus v1).
@@ -236,7 +235,7 @@ Fake-Knappheit, Formulare mit Gesundheitsdaten.
 6. **Was drin ist** — 15 Vorlagen (Beispiele!), Stufenplan, Situations-Finder, 7-Tage-Start.
 7. **Für wen / nicht für wen** — Selbstqualifikation + Red-Flag-Hinweis mit Nummern.
 8. **Beweis / Ehrlichkeit** — „Was die Forschung zeigt — und was nicht"; Autorenbox transparent.
-9. **Angebot** — Umfang, 29 € einmalig, Garantie, CTA.
+9. **Angebot** — Umfang, 24 € einmalig, Garantie, CTA.
 10. **FAQ** — 5–7 Fragen (nicht 12).
 11. **Abschluss + P.S.** — echter Zeitdruck (Schuljahr, Briefe, Zeugnis), ein Schritt.
 
@@ -252,7 +251,7 @@ Keywords: `STUFEN` (neutral, kein Gesundheitsdatum).
 | 3 | „Wir warten auf einen Therapieplatz." | „Überbrückung und Vorbereitung — kein Ersatz; das Buch sagt, wann du nicht warten darfst." |
 | 4 | „Mein Kind ist 15. Es schwänzt doch nur." | „Kann sein. Der Unterschied ist wichtig — in 7 Tagen beobachten, ohne Etikett." |
 | 5 | „Was, wenn mein Kind depressiv ist?" | „Dann ist das Buch nicht der erste Schritt — Red-Flag-Seite sagt, wer dir gehört." |
-| 6 | „29 € für ein PDF? Die Beratungsstelle ist gratis." | „Gratis gibt es — mit Wartezeit. Das hier ist die Hilfe für heute Abend. 30 Tage Geld zurück." |
+| 6 | „24 € für ein PDF? Die Beratungsstelle ist gratis." | „Gratis gibt es — mit Wartezeit. Das hier ist die Hilfe für heute Abend. 30 Tage Geld zurück." |
 | 7 | „Keine Zeit, keine Kraft." | „Kein Kurs, keine Termine. Ein Abschnitt am Abend, ein Satz am Morgen." |
 | 8 | „Mein Partner zieht nicht mit." | „Du kannst anfangen, ohne dass alle mitziehen. Fürs Gespräch gibt es eine Vorlage." |
 | 9 | „Was, wenn es nicht klappt?" | „Niemand kann ehrlich ‚in 2 Wochen zurück' versprechen. Du bekommst Verstehen, Plan, Grenzen." |
@@ -333,7 +332,7 @@ Ehrlich: „Das kann dauern. Rückschläge gehören dazu." Keine Garantie.
 | 4 | Persona | **Katrin Kaiser** (wie Insomnie), 44, Sohn Jonas 15; **KI-generierte Figur, überall klar gekennzeichnet** | Nutzerwunsch + 07 (AI Act/UWG) | nein (Name) |
 | 5 | Mechanismus | **Der Stufenplan** (Druck raus · Worte finden · Stufen gehen) + 5 Stufen + „Wer noch helfen muss" | 05 | nein |
 | 6 | Buchform | 4 Teile, 12 Kapitel, 15 Vorlagen, 7-Tage-Start, ~28–30k Wörter, ~110–120 S. | 06 + 05 verdichtet | Wortbudget |
-| 7 | Preis | **29 € einmalig**, 30 Tage Geld-zurück | 04 c.2; 02; 06 | Test 24 € |
+| 7 | Preis | **24 € einmalig**, 30 Tage Geld-zurück | 04 c.2; 02; 06 | gesetzt 2026-12-21 |
 | 8 | Bestandteile | Buch PDF + EPUB · 15 Vorlagen zum Ausdrucken · Notfallkarte · 7-Tage-Start | 04 c.3, 06 3.7 | ja |
 | 9 | Leseprobe | existiert, aber **nicht auf der Landingpage** (Nutzerregel); nur DM/auf Nachfrage | Nutzeranweisung | nein |
 | 10 | Keyword | **STUFEN** | neutral, kein Gesundheitsdatum, Mechanismus | ja |
@@ -359,7 +358,7 @@ Ehrlich: „Das kann dauern. Rückschläge gehören dazu." Keine Garantie.
 |---|---|---|
 | 1 | Riesiger Bedarf (Traction-Fit 8,9, Hypothese) vs. schwache kommerzielle Suchnachfrage (0 Vorschläge für „Schulverweigerung coaching") | Verkauf über Story/Reels, nicht SEO; die Tür ist „geht nicht mehr zur Schule". (05, 02) |
 | 2 | „Rutscht ab" 10/10 Emotion vs. 0 Suchvolumen | nur Story/Agitation, nie Titel. (05) |
-| 3 | Preis: 24 € (Freund) vs. 27 € (06) vs. 29 € (04) | 29 € regulär; Test 24 € nach Validierung; keine Evidenz vorhanden. |
+| 3 | Preis: 24 € (Freund) vs. 27 € (06) vs. 29 € (04) | 24 € (gesetzt 2026-12-21); keine Evidenz vorhanden. |
 | 4 | Länge: 60–80 S. (05) vs. 100–120 S. (06) | ~110–120 S. mit sehr kurzen Kapiteln + Situations-Finder + 7-Tage-Einstieg; kein Programm. |
 | 5 | „Workbook" (04/06) vs. „kein Programm" (05) | nicht „Workbook" nennen: **„Die 15 Vorlagen zum Ausdrucken"** + Notfallkarte + 7-Tage-Start. |
 | 6 | Freundes-Formel (funktioniert) vs. Kopie-Eindruck (v2 gescheitert) | Form (kurze Kapitel, Vorlagen-Anatomie, Situations-Q&A) ja — aber eigene Bilder, eigene Struktur, eigene Sprache, eigenes Design. Keine Freundes-Sätze. |

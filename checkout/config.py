@@ -25,7 +25,9 @@ def _bool(name: str, default: bool = False) -> bool:
 class Settings:
     base_url: str = field(default_factory=lambda: os.getenv("PUBLIC_BASE_URL", "http://127.0.0.1:8900").rstrip("/"))
     mock_mode: bool = field(default_factory=lambda: _bool("MOCK_MODE", True))
-    price_cents: int = field(default_factory=lambda: int(os.getenv("PRICE_CENTS", "2900")))
+    # Fester Produktpreis: 24 €. Das alte PRICE_CENTS (2800) aus dem Vorgängerprojekt in
+    # Vercel wird bewusst nicht gelesen, damit der Checkout sicher 24 € berechnet.
+    price_cents: int = field(default_factory=lambda: int(os.getenv("WDS_PRICE_CENTS", "2400")))
     currency: str = field(default_factory=lambda: os.getenv("CURRENCY", "EUR").upper())
     # 30 Tage sind das Kundenversprechen; ein altes Env mit weniger darf es nicht verkürzen.
     guarantee_days: int = field(

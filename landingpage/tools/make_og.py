@@ -67,7 +67,7 @@ def main() -> int:
 
     pill = (x, 530, x + 342, 582)
     draw.rounded_rectangle(pill, radius=26, fill=APRICOT)
-    draw.text((x + 24, 543), "29 € · Sofort per E-Mail", font=font("Inter-SemiBold.ttf", 21), fill=PLUM)
+    draw.text((x + 24, 543), "24 € · Sofort per E-Mail", font=font("Inter-SemiBold.ttf", 21), fill=PLUM)
 
     image.save(OUT, optimize=True)
     print(f"{OUT} ({OUT.stat().st_size // 1024} KB)")

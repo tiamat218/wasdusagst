@@ -25,8 +25,8 @@ Landingpage über `app.frontend()` vom CDN aus.
 
 | Variable | Wert / Zweck |
 |---|---|
-| `PUBLIC_BASE_URL` | `https://wasdusagst.de` |
-| `PRICE_CENTS` | `2900` (Preis serverseitig, nie vom Browser) |
+| `PUBLIC_BASE_URL` | `https://nichtfrueherinsbett.de` |
+| `WDS_PRICE_CENTS` | `2400` (24 €; Preis serverseitig, nie vom Browser. Das alte `PRICE_CENTS` aus dem Vorgängerprojekt wird bewusst ignoriert.) |
 | `CURRENCY` | `EUR` |
 | `GUARANTEE_DAYS` | `30` |
 | `STRIPE_SECRET_KEY` | `sk_test_…` / `sk_live_…` |
@@ -176,7 +176,7 @@ Buchmail ohne Anhänge und Stripe-Webhook-Idempotenz.
   Widerrufsverlust“ ist Pflicht für digitale Inhalte.
 - **DSGVO Art. 9:** separate Einwilligung, weil der Kauf auf die
   familiäre Situation schließen lässt; im Checkout vorhanden.
-- **PAngV:** 29 € als Gesamtpreis ausweisen; USt-Wortlaut (Regelbesteuerung vs. § 19 UStG) mit Steuerberatung klären.
+- **PAngV:** 24 € als Gesamtpreis ausweisen; USt-Wortlaut (Regelbesteuerung vs. § 19 UStG) mit Steuerberatung klären.
 - **§ 356a BGB:** elektronische Widerrufsfunktion auf `widerruf.html` (vorhanden, testen).
 - **§ 312j BGB:** Button „zahlungspflichtig bestellen“ (Stripe-Button so beschriftet; PayPal-Button-Wortlaut prüfen).
 - **HWG:** keine Heilversprechen, keine Wirkgarantien.

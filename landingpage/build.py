@@ -25,7 +25,7 @@ ROOT = Path(__file__).resolve().parent
 SRC = ROOT / "src"
 CONFIG = json.loads((ROOT / "site.config.json").read_text(encoding="utf-8"))
 PROJECT = ROOT.parent
-PRICE_EUR = int(CONFIG.get("price_eur", 29))
+PRICE_EUR = int(CONFIG.get("price_eur", 24))
 COVER = PROJECT / "product" / "ebook" / "build" / "cover" / "cover-final.png"
 
 
@@ -53,7 +53,7 @@ def money(value: int) -> str:
 
 def replacements() -> dict[str, str]:
     checkout = str(CONFIG.get("checkout_url") or "").strip()
-    price = int(CONFIG.get("price_eur", 29))
+    price = int(CONFIG.get("price_eur", 24))
     guarantee = int(CONFIG.get("guarantee_days", 30))
     company = CONFIG.get("company", {})
     base = str(CONFIG.get("canonical_base") or "").rstrip("/")

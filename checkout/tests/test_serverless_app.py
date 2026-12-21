@@ -34,7 +34,7 @@ class ServerlessCheckoutTests(unittest.TestCase):
         self.settings = Settings(
             base_url="http://testserver",
             mock_mode=False,
-            price_cents=2900,
+            price_cents=2400,
             stripe_secret_key="sk_test_fake",
             stripe_publishable_key="pk_test_fake",
             paypal_client_id="paypal-client",
@@ -60,7 +60,7 @@ class ServerlessCheckoutTests(unittest.TestCase):
         self.assertEqual(response.status_code, 200)
         data = response.json()
         self.assertFalse(data["mock_mode"])
-        self.assertEqual(data["price"], "29.00")
+        self.assertEqual(data["price"], "24.00")
         self.assertEqual(data["currency"], "EUR")
 
     def test_checkout_requires_all_consents(self) -> None:
@@ -176,7 +176,7 @@ class ServerlessCheckoutTests(unittest.TestCase):
             "payment_status": "paid",
             "status": "complete",
             "email": "buyer@example.com",
-            "amount": "29.00",
+            "amount": "24.00",
             "currency": "EUR",
         }
         with patch.object(StripeProvider, "retrieve_session", return_value=paid):
@@ -193,7 +193,7 @@ class ServerlessCheckoutTests(unittest.TestCase):
             "payment_status": "unpaid",
             "status": "open",
             "email": "buyer@example.com",
-            "amount": "29.00",
+            "amount": "24.00",
             "currency": "EUR",
         }
         with patch.object(StripeProvider, "retrieve_session", return_value=pending):
@@ -205,7 +205,7 @@ class ServerlessCheckoutTests(unittest.TestCase):
         settings = Settings(
             base_url="http://testserver",
             mock_mode=False,
-            price_cents=2900,
+            price_cents=2400,
             stripe_secret_key="sk_test_fake",
             stripe_webhook_secret="whsec_test",
             download_secret="test-download-secret",
@@ -220,7 +220,7 @@ class ServerlessCheckoutTests(unittest.TestCase):
             "payment_status": "paid",
             "status": "complete",
             "email": "buyer@example.com",
-            "amount": "29.00",
+            "amount": "24.00",
             "currency": "EUR",
             "metadata": {},
         }
@@ -255,7 +255,7 @@ class ServerlessCheckoutTests(unittest.TestCase):
             "id": "PAYPAL-1",
             "status": "COMPLETED",
             "custom_id": "WDS-C111-20261202T213800Z-2026-12-21",
-            "amount": "29.00",
+            "amount": "24.00",
             "currency": "EUR",
             "email": "buyer@example.com",
         }
@@ -269,7 +269,7 @@ class ServerlessCheckoutTests(unittest.TestCase):
             "id": "PAYPAL-1",
             "status": "COMPLETED",
             "custom_id": "OTHER",
-            "amount": "29.00",
+            "amount": "24.00",
             "currency": "EUR",
             "email": "buyer@example.com",
         }

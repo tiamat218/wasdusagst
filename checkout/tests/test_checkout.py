@@ -53,8 +53,17 @@ class CheckoutFlowTests(unittest.TestCase):
         self.assertEqual(response.status_code, 200)
         data = response.json()
         self.assertTrue(data["mock_mode"])
-        self.assertEqual(data["price"], "29.00")
+        self.assertEqual(data["price"], "24.00")
         self.assertEqual(data["currency"], "EUR")
+
+    def test_price_is_fixed_24_even_with_legacy_env(self) -> None:
+        import os
+        from unittest.mock import patch
+
+        env = {k: v for k, v in os.environ.items() if k not in ("PRICE_CENTS", "WDS_PRICE_CENTS")}
+        env["PRICE_CENTS"] = "2800"
+        with patch.dict(os.environ, env, clear=True):
+            self.assertEqual(Settings().price_cents, 2400)
 
     def test_missing_consent_is_rejected(self) -> None:
         response = self.client.post(
@@ -258,7 +267,7 @@ class ProviderPayloadTests(unittest.TestCase):
         kwargs = create.call_args.kwargs
         self.assertEqual(kwargs["client_reference_id"], "ORD-1")
         self.assertEqual(kwargs["metadata"]["order_id"], "ORD-1")
-        self.assertEqual(kwargs["line_items"][0]["price_data"]["unit_amount"], 2900)
+        self.assertEqual(kwargs["line_items"][0]["price_data"]["unit_amount"], 2400)
         self.assertIn("success.html", kwargs["success_url"])
         self.assertIn("cancel.html", kwargs["cancel_url"])
 
@@ -294,7 +303,7 @@ class ProviderPayloadTests(unittest.TestCase):
         self.assertEqual(result["id"], "PAY-2")
         payload = post.call_args_list[1].kwargs["json"]
         self.assertEqual(payload["purchase_units"][0]["custom_id"], "ORD-2")
-        self.assertEqual(payload["purchase_units"][0]["amount"]["value"], "29.00")
+        self.assertEqual(payload["purchase_units"][0]["amount"]["value"], "24.00")
         with patch("checkout.providers.httpx.post", side_effect=[captured]):
             capture = provider.capture_order("PAY-2")
         self.assertEqual(capture["status"], "COMPLETED")
@@ -326,14 +335,14 @@ class StripeSessionShapeTests(unittest.TestCase):
                 "object": "checkout.session",
                 "payment_status": "unpaid",
                 "status": "open",
-                "amount_total": 2900,
+                "amount_total": 2400,
                 "currency": "eur",
                 "metadata": {"order_id": "ORD-1"},
             }
         )
         self.assertEqual(result["payment_status"], "unpaid")
         self.assertEqual(result["email"], "")
-        self.assertEqual(result["amount"], "29.00")
+        self.assertEqual(result["amount"], "24.00")
         self.assertEqual(result["order_id"], "ORD-1")
 
     def test_paid_session_takes_email_from_customer_details(self) -> None:
@@ -343,7 +352,7 @@ class StripeSessionShapeTests(unittest.TestCase):
                 "object": "checkout.session",
                 "payment_status": "paid",
                 "status": "complete",
-                "amount_total": 2900,
+                "amount_total": 2400,
                 "currency": "eur",
                 "customer_details": {"email": "kunde@example.com"},
                 "metadata": {},

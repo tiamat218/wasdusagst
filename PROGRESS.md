@@ -60,6 +60,17 @@
 - Neu gebaut: PDF **97 S. / 24 Lesezeichen**, Print 92 S., EPUB (epubcheck 0/0),
   Leseprobe **18 S.**, Website (11 Seiten), OG-Bild, Cover, Previews + REVIEW.html. **48/48 Tests grün.**
 
+## 2026-12-21 — Preis 24 € + Deploy über nichtfrueherinsbett.de
+
+- Preis überall auf **24 €** gesetzt: `site.config.json` (`price_eur: 24`), Website (Header, Hero,
+  Angebot, FAQ, AGB, Checkout, JSON-LD), OG-Bild, Checkout (`checkout/config.py`: `price_cents` 2400
+  über `WDS_PRICE_CENTS`; das alte `PRICE_CENTS=2800` aus dem Vercel-Projekt wird bewusst ignoriert),
+  Smoke-Test, Konzept/Synthese, Docs. Neuer Test: Preis bleibt 24 € trotz altem `PRICE_CENTS` →
+  **49/49 Tests grün.**
+- Push nach `tiamat218/nichtfrueherinsbett.de` (`main`, auf der alten Historie): Vercel-Projekt,
+  Domain und die vorhandenen Stripe-/PayPal-/SMTP-Env-Variablen werden weiterverwendet. Checkout-Code
+  ist strukturgleich mit der alten Seite (gleiche Routen, gleiche Env-Namen, gleiches `checkout.js`).
+
 ## Offen
 
 - [ ] Freigabe, Domain/E-Mail, Keys + Webhooks, anwaltliche Prüfung, Reels.

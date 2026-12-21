@@ -8,7 +8,7 @@ Ein **Praxis-Ratgeber für Eltern** — kein Programm, kein Kurs, kein Workbook-
 **Untertitel:** 15 Wort-für-Wort-Vorlagen für dein Kind, die Schule und das Amt – und der Stufenplan, der euch Schritt für Schritt zurück in den Schulalltag begleitet
 **Autorin:** Katrin Kaiser (KI-generierte Figur; Hinweis nur im Impressum — Buch, Leseprobe, Website)
 **Position:** „Nicht allein mit der Schule.“ · Feind: „Sie müssen konsequenter sein.“ · Mechanismus: **Der Stufenplan** (Druck raus · Worte finden · Stufen gehen)
-**Preis:** 29 € einmalig · 30 Tage Geld-zurück · PDF + EPUB + 15 Vorlagen zum Ausdrucken + Notfallkarte + 7-Tage-Start
+**Preis:** 24 € einmalig · 30 Tage Geld-zurück · PDF + EPUB + 15 Vorlagen zum Ausdrucken + Notfallkarte + 7-Tage-Start
 **Domain/E-Mail (Platzhalter):** `https://wasdusagst.de` / `katrin@wasdusagst.de` · Keyword: `STUFEN`
 
 ---
@@ -41,7 +41,7 @@ Ein **Praxis-Ratgeber für Eltern** — kein Programm, kein Kurs, kein Workbook-
 | Notfallkarte | 1 Seite (Nummern DE/AT/CH, Red Flags, 4 Schritte bei Suizidalität) |
 | 7-Tage-Start | 2 Seiten (7 Tage + Tracker) |
 | Linter | **0 Sätze über 25 Wörter** |
-| Checkout-Tests | **48/48 grün** (Preis 29 €, 5 Produktdateien, Widerruf, Art.-9-Einwilligung) |
+| Checkout-Tests | **49/49 grün** (Preis 24 €, 5 Produktdateien, Widerruf, Art.-9-Einwilligung) |
 
 ## Buchstruktur
 
@@ -88,21 +88,29 @@ keine weißen Ränder; dezente Seitenzahlen unten mittig (ab Seite 2, ohne Cover
 
 ## Domain, E-Mail, Zahlung
 
-- Domain/E-Mail sind **Platzhalter** (`https://wasdusagst.de`, `katrin@wasdusagst.de`) — in
-  `landingpage/site.config.json` und `checkout/.env` eintragen.
-- Checkout/Webhooks: Technik und Pfade wie im Insomnie-System; `PUBLIC_BASE_URL` auf die neue
-  Domain stellen, Stripe-/PayPal-Webhook-URLs ebenfalls.
-- **Neu: § 356a BGB** — elektronische Widerrufsfunktion: `landingpage/widerruf.html#widerruf-form`
+- **Deploy:** wird nach **`tiamat218/nichtfrueherinsbett.de`** (`main`) gepusht und läuft im
+  bestehenden Vercel-Projekt mit der Domain nichtfrueherinsbett.de — die vorhandenen Env-Variablen
+  (`STRIPE_*`, `PAYPAL_*`, `DOWNLOAD_SECRET`, `SMTP_*`, `PUBLIC_BASE_URL`) werden weiterverwendet.
+  Checkout-Code und `checkout.js` sind strukturgleich mit der alten Seite (gleiche Routen, gleiche
+  Env-Namen). Zweites Repo: `tiamat218/wasdusagst`.
+- Domain/E-Mail in der Website: `https://wasdusagst.de` / `katrin@wasdusagst.de` in
+  `landingpage/site.config.json`. Für eine andere Domain: `PUBLIC_BASE_URL` und Stripe-Webhook-URL
+  (`/webhooks/stripe`) in Vercel umstellen; `checkout/smoke_live.py` prüft standardmäßig
+  `https://nichtfrueherinsbett.de`.
+- **Preis:** **24 €** = 2400 Cent. `checkout/config.py` liest `WDS_PRICE_CENTS` (Standard 2400) — das
+  alte `PRICE_CENTS` (2800) aus dem Vorgängerprojekt in Vercel wird bewusst ignoriert.
+- **§ 356a BGB** — elektronische Widerrufsfunktion: `landingpage/widerruf.html#widerruf-form`
   → `POST /api/widerruf` → Bestätigung auf dem Bildschirm + E-Mail an Käufer:in (Inhalt, Datum,
   Uhrzeit) + Kopie an Support. (SMTP muss konfiguriert sein für die E-Mail-Bestätigung.)
 - Neue Produktdateien im Checkout: `was-du-sagst-ebook.pdf/.epub`, `was-du-sagst-vorlagen.pdf`,
   `was-du-sagst-notfallkarte.pdf`, `was-du-sagst-7-tage.pdf` (`checkout/prepare_products.py`).
-- `CONSENT_PREFIX = "WDS-"`, `AGB_VERSION = "2026-12-21"`, Preis 2900 Cent.
+- `CONSENT_PREFIX = "WDS-"`, `AGB_VERSION = "2026-12-21"`.
 
 ## Offen (vor Livegang)
 
 - [ ] Freigabe Titel/Positionierung/Persona (Katrin Kaiser als KI-Figur) — `research/08_synthesis/KONZEPT.md`
-- [ ] Neue Domain + E-Mail eintragen; Stripe-/PayPal-Keys + Webhook-URLs umstellen
+- [ ] Domain/E-Mail final klären: Website/Impressum nennen `wasdusagst.de`, Deploy läuft über
+      `nichtfrueherinsbett.de` (Vercel-Env `PUBLIC_BASE_URL`, `SMTP_FROM`, `SUPPORT_EMAIL`)
 - [ ] Anwaltliche Prüfung: HWG-Anwendbarkeit aufs E-Book, AI-Act-/Deepfake-Einordnung der Figur,
       § 356a-Umsetzung, § 312j-Buttonbeschriftung (PayPal-Button!), AGB/Widerruf/Datenschutz,
       Umsatzsteuer-Wortlaut (§ 19 UStG?), DSFA, Drittland/DPF

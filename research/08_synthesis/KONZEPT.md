@@ -14,7 +14,7 @@
 | **Autorin** | Katrin Kaiser (KI-generierte Figur; transparent gekennzeichnet) |
 | **Positionierung** | „Nicht allein mit der Schule." — Feind: „Sei konsequenter." — Mechanismus: Der Stufenplan |
 | **Zielgruppe** | Eltern (v. a. Mütter 35–55) von Teenagern 12–17, deren Kind nicht mehr zur Schule geht |
-| **Preis** | 29 € einmalig · 30 Tage Geld-zurück (zusätzlich zum gesetzlichen Widerruf) |
+| **Preis** | 24 € einmalig · 30 Tage Geld-zurück (zusätzlich zum gesetzlichen Widerruf) |
 | **Paket** | Hauptbuch PDF + EPUB · Die 15 Vorlagen zum Ausdrucken (PDF) · Notfallkarte (PDF) · Der 7-Tage-Start (PDF) |
 | **Umfang Buch** | ~28.000–31.000 Wörter · 4 Teile · 12 Kapitel · 15 nummerierte Vorlagen · ~112–122 Seiten A4 |
 | **Sprache** | Deutsch (de-DE), Du-Form, kurze Sätze |
@@ -279,7 +279,7 @@ Ruhig, warm, erwachsen, literarisch; ein Akzent; ein nächster Schritt. **Eigene
 
 | # | Abschnitt | Aufgabe | Inhalt (Richtung) |
 |---|---|---|---|
-| 1 | **Header** | Orientierung, Marke | Stufen-Logo · „Was du sagst" · Nav (Der Stufenplan · Die 15 Vorlagen · Für wen · Fragen) · CTA „29 € · Sofort lesen" |
+| 1 | **Header** | Orientierung, Marke | Stufen-Logo · „Was du sagst" · Nav (Der Stufenplan · Die 15 Vorlagen · Für wen · Fragen) · CTA „24 € · Sofort lesen" |
 | 2 | **Hero** | In 5 s: Wer, was, für wen; erstes Vertrauen | Eyebrow „Für Eltern von Kindern zwischen 10 und 18"; H1: **„Sie müssen konsequenter sein."** + Sub-H1/These: „Das ist der Satz, der die meisten Eltern in dieser Lage kaputt macht. Er ist falsch."; Titel-Zeile „Was du sagst, wenn dein Kind nicht mehr zur Schule geht"; Untertitel; CTA; Chips (15 Vorlagen · ~115 Seiten · PDF + EPUB · 30 Tage Geld-zurück); Cover-Mock |
 | 3 | **Spiegel** (dunkel) | „Das bin ich" | 07:40 · Diele · Schultasche; Briefe; „Läuft."; „Ich habe alles versucht" — 3–4 Szenenblöcke |
 | 4 | **Entlastung** | Scham senken | „Es geht nicht um Schuld." · „Du hast getan, was du wusstest." · „Du hast nicht zu wenig getan — du hast gegen das falsche Problem gekämpft." |
@@ -289,7 +289,7 @@ Ruhig, warm, erwachsen, literarisch; ein Akzent; ein nächster Schritt. **Eigene
 | 8 | **Was drin ist** | Wert sichtbar | 4 Produktkarten: Buch (115 S., 12 Kap.), 15 Vorlagen zum Ausdrucken, Notfallkarte, 7-Tage-Start |
 | 9 | **Für wen / nicht für wen** | Selbstqualifikation, Ehrlichkeit | 4 Ja / 4 Nein; Safety-Box mit Nummern (112, 116 117, Telefonseelsorge, Nummer gegen Kummer, AT/CH) |
 | 10 | **Beweis / Ehrlichkeit** | Skepsis abbauen | „Was die Forschung zeigt — und was nicht" (klein, ohne g-Werte im Hero; 3–4 Sätze + Quellen); Autorenbox Katrin (transparent, KI-Figur) |
-| 11 | **Angebot** (dunkel) | Kaufen lassen | Was du bekommst; 29 € einmalig; 30 Tage Geld-zurück; CTA; 3 Kauf-Schritte; keine Fake-Knappheit; echte Zeitachse („Das Schuljahr wartet nicht.") |
+| 11 | **Angebot** (dunkel) | Kaufen lassen | Was du bekommst; 24 € einmalig; 30 Tage Geld-zurück; CTA; 3 Kauf-Schritte; keine Fake-Knappheit; echte Zeitachse („Das Schuljahr wartet nicht.") |
 | 12 | **FAQ** | Einwände | 6 Fragen: „Ich habe schon alles versucht." · „Was, wenn mein Kind nicht mitzieht?" · „Ist das nicht zu teuer?" · „Ich bin keine Psychologin – kann ich das?" · „Was, wenn es nicht klappt?" · „Muss mein Kind das lesen?" |
 | 13 | **Abschluss + P.S.** | Letzter Anstoß | „Du musst heute nicht alles ändern. Ein Schritt reicht." + CTA + P.S. (Schuljahr/Briefe) |
 | 14 | **Footer** | Recht, Safety, Vertrauen | Disclaimer „Kein Therapieersatz. Keine Diagnose. Keine Rechtsberatung."; Notrufnummern; Links: Impressum · Datenschutz · AGB · Widerruf (inkl. **„Vertrag widerrufen"**-Funktion) |
@@ -299,14 +299,14 @@ kein Coaching-Preisvergleich im Hero · keine „Kein Abo"-Abwehr im Hero · 6 F
 
 ### 4.3 Weitere Seiten
 
-`checkout.html` (Preis 29 €, PDF+EPUB, Art.-9-Einwilligung, „zahlungspflichtig bestellen",
+`checkout.html` (Preis 24 €, PDF+EPUB, Art.-9-Einwilligung, „zahlungspflichtig bestellen",
 Widerrufsbelehrung, § 356-Abs.-6-Checkbox, „sofort per E-Mail") · `success.html`, `cancel.html`,
 `mock-pay.html`, `danke.html` · `impressum.html` (KI-Figur-Hinweis) · `datenschutz.html` ·
 `agb.html` · `widerruf.html` (**+ elektronische Widerrufsfunktion § 356a BGB**) · `404.html`.
 
 ### 4.4 Checkout-Anpassungen (aus Insomnie/unser-neuanfang übernommen)
 
-- Preis: **2900** Cent; `PRICE_CENTS=2900`; `guarantee_days=30`.
+- Preis: **2400** Cent (24 €); `WDS_PRICE_CENTS=2400` (altes `PRICE_CENTS` wird ignoriert); `guarantee_days=30`.
 - Produktname: „Was du sagst, wenn dein Kind nicht mehr zur Schule geht — Praxis-Ratgeber für Eltern".
 - Beschreibung: „Buch (PDF + EPUB) + 15 Vorlagen zum Ausdrucken + Notfallkarte + 7-Tage-Start".
 - Consent-Präfix: **`WDS-`**; `AGB_VERSION = "2026-12-21"` (Datum final setzen).
@@ -367,7 +367,7 @@ python -m unittest discover -s checkout/tests
 - [ ] Keine erfundenen Reviews/Testimonials; kein „Bewertungen"-Abschnitt ohne echte
 - [ ] § 356a-Widerrufsfunktion vorhanden + getestet; § 356-Abs.-6-Checkbox im Checkout
 - [ ] Art.-9-Einwilligung im Checkout; keine Gesundheitsdaten in URL/Parametern
-- [ ] Preis 29 € konsistent (Seite, Checkout, AGB, E-Mail); PAngV-Wortlaut geklärt
+- [ ] Preis 24 € konsistent (Seite, Checkout, AGB, E-Mail); PAngV-Wortlaut geklärt
 - [ ] Linter: 0 Sätze > 25 Wörter; epubcheck 0/0; Lesezeichen/TOC vollständig
 - [ ] Screenshots Desktop/Mobil; Review-Sheet `REVIEW.html`
 - [ ] Offene Anwaltsfragen (07, Kategorie A) im README dokumentiert

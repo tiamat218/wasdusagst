@@ -4,12 +4,12 @@
    Schriften: Fraunces (Display), Inter (Text/UI). Kein Framework, kein Tracker.
    ========================================================================== */
 
-@font-face { font-family: "Inter"; src: url("../fonts/Inter-Regular.woff2?v=6c3c7cd703") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
-@font-face { font-family: "Inter"; src: url("../fonts/Inter-Medium.woff2?v=6c3c7cd703") format("woff2"); font-weight: 500; font-style: normal; font-display: swap; }
-@font-face { font-family: "Inter"; src: url("../fonts/Inter-SemiBold.woff2?v=6c3c7cd703") format("woff2"); font-weight: 600; font-style: normal; font-display: swap; }
-@font-face { font-family: "Inter"; src: url("../fonts/Inter-Bold.woff2?v=6c3c7cd703") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
-@font-face { font-family: "Fraunces"; src: url("../fonts/Fraunces-Variable-Latin.woff2?v=6c3c7cd703") format("woff2"); font-weight: 100 900; font-style: normal; font-display: swap; }
-@font-face { font-family: "Fraunces"; src: url("../fonts/Fraunces-Variable-Italic-Latin.woff2?v=6c3c7cd703") format("woff2"); font-weight: 100 900; font-style: italic; font-display: swap; }
+@font-face { font-family: "Inter"; src: url("../fonts/Inter-Regular.woff2?v=3057e4b7e3") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Inter"; src: url("../fonts/Inter-Medium.woff2?v=3057e4b7e3") format("woff2"); font-weight: 500; font-style: normal; font-display: swap; }
+@font-face { font-family: "Inter"; src: url("../fonts/Inter-SemiBold.woff2?v=3057e4b7e3") format("woff2"); font-weight: 600; font-style: normal; font-display: swap; }
+@font-face { font-family: "Inter"; src: url("../fonts/Inter-Bold.woff2?v=3057e4b7e3") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "Fraunces"; src: url("../fonts/Fraunces-Variable-Latin.woff2?v=3057e4b7e3") format("woff2"); font-weight: 100 900; font-style: normal; font-display: swap; }
+@font-face { font-family: "Fraunces"; src: url("../fonts/Fraunces-Variable-Italic-Latin.woff2?v=3057e4b7e3") format("woff2"); font-weight: 100 900; font-style: italic; font-display: swap; }
 
 :root {
   --ink: #241a2b;
