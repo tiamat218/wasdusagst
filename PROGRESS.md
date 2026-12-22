@@ -123,6 +123,13 @@
   → **ALLES OK**.
 - `smoke_live.py`, README und checkout/README auf `wasdusagst.de` umgestellt; Code/Doku gepusht.
 
+## 2026-12-22 — ManyChat-Funnel: Vorschlag v6 + Keyword SCHULE
+
+- Vorschlag für die Kommentar-Automation (v6): Desktop/Manychat-Automation-Vorschlag-wasdusagst.md.
+  Keyword `SCHULE`, Frage „Was macht dir gerade am meisten zu schaffen?“ (Der Morgen / Schule & Briefe / Die Vorwürfe von außen),
+  Verkaufstext mit „Du hast SCHULE kommentiert …“ + Inhalts-Teaser + 24 € + Garantie → Button „Zum Buch“ → wasdusagst.de/checkout.html.
+- Website-Keyword auf `SCHULE` umgestellt (`site.config.json`, `site.js`, Doku/Synthese). ManyChat selbst: noch nicht geändert.
+
 ## Offen
 
 - [ ] Freigabe, Domain/E-Mail, Keys + Webhooks, anwaltliche Prüfung, Reels.

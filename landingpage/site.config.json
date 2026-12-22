@@ -5,7 +5,7 @@
   "guarantee_days": 30,
   "checkout_url": "checkout.html",
   "checkout_provider": "Stripe oder PayPal",
-  "manychat_keyword": "STUFEN",
+  "manychat_keyword": "SCHULE",
   "audio_status": "none",
   "company": {
     "name": "Devrim Cebe",

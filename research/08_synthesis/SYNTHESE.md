@@ -240,7 +240,7 @@ Fake-Knappheit, Formulare mit Gesundheitsdaten.
 11. **Abschluss + P.S.** — echter Zeitdruck (Schuljahr, Briefe, Zeugnis), ein Schritt.
 
 **Nutzerregeln:** Leseprobe **nicht** auf der Landingpage. Keine Studien/g-Werte im Hero.
-Keywords: `STUFEN` (neutral, kein Gesundheitsdatum).
+Keywords: `SCHULE` (neutral, kein Gesundheitsdatum; Devrim-Entscheid 2026-12-22, vorher `STUFEN`).
 
 ### 4.4 Einwand-Top-10 (Kurzform; Langform in 04, Abschnitt e)
 
@@ -268,7 +268,7 @@ Ebook-Schwäche (Theorie ohne Vorlage). (Vollständig: 04, Abschnitt g)
 
 ### 4.6 Test- und Verteilungslogik (später, nicht Teil des Builds)
 
-- 3 Reels × 3 Hooks (Feind / Szene / Entlastung), 7 Tage, Kommentar `STUFEN` → DM → Seite.
+- 3 Reels × 3 Hooks (Feind / Szene / Entlastung), 7 Tage, Kommentar `SCHULE` → DM → Seite.
 - 200–300 € Lernbudget; Gewinner +20 %. Schönfärberei vermeiden: Zahlen sind Annahmen (04 h).
 - Paid: 18+/25+, keine „Du hast Schulangst"-Ad-Copy (Meta Personal Attributes, 07).
 
@@ -335,11 +335,11 @@ Ehrlich: „Das kann dauern. Rückschläge gehören dazu." Keine Garantie.
 | 7 | Preis | **24 € einmalig**, 30 Tage Geld-zurück | 04 c.2; 02; 06 | gesetzt 2026-12-21 |
 | 8 | Bestandteile | Buch PDF + EPUB · 15 Vorlagen zum Ausdrucken · Notfallkarte · 7-Tage-Start | 04 c.3, 06 3.7 | ja |
 | 9 | Leseprobe | existiert, aber **nicht auf der Landingpage** (Nutzerregel); nur DM/auf Nachfrage | Nutzeranweisung | nein |
-| 10 | Keyword | **STUFEN** | neutral, kein Gesundheitsdatum, Mechanismus | ja |
+| 10 | Keyword | **SCHULE** | neutral, kein Gesundheitsdatum | ja |
 | 11 | Domain/E-Mail | Platzhalter `https://wasdusagst.de` / `katrin@wasdusagst.de` | Nutzer kauft Domain | ja |
 | 12 | Design | Eigene visuelle Identität: **„Morgenlicht & Stufen"** — warmes Pflaumen/Dunkel, Apricot, Creme; Fraunces + Inter; Stufen-/Lichtmotiv; ruhig, visuell, ein nächster Schritt | 05, 06, Memory „ADHS & visuell"; **kein** Insomnie- oder v2-Design | im Detail offen |
 | 13 | Technik | Landingpage-Framework + Checkout aus dem Insomnie-System, Inhalte neu; **§ 356a-Widerrufsfunktion neu** | 07; Nutzer behält Checkout/Webhooks | ja |
-| 14 | Kanal | Reels/Story → Kommentar STUFEN → DM → Seite; kein Such-Intent | 05, 04 | ja |
+| 14 | Kanal | Reels/Story → Kommentar SCHULE → DM → Seite; kein Such-Intent | 05, 04 | ja |
 
 ### 6.1 Das Komplettpaket (Value Stack, ehrlich benannt)
 

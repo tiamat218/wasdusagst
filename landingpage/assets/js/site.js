@@ -4,7 +4,7 @@
   "use strict";
 
   var body = document.body;
-  var keyword = body.getAttribute("data-manychat-keyword") || "STUFEN";
+  var keyword = body.getAttribute("data-manychat-keyword") || "SCHULE";
   var search = new URLSearchParams(window.location.search);
   var debug = search.has("debug");
   var utm = {};

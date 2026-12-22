@@ -9,7 +9,7 @@ Ein **Praxis-Ratgeber für Eltern** — kein Programm, kein Kurs, kein Workbook-
 **Autorin:** Katrin Kaiser (KI-generierte Figur; Hinweis nur im Impressum — Buch, Leseprobe, Website)
 **Position:** „Nicht allein mit der Schule.“ · Feind: „Sie müssen konsequenter sein.“ · Mechanismus: **Der Stufenplan** (Druck raus · Worte finden · Stufen gehen)
 **Preis:** 24 € einmalig · 30 Tage Geld-zurück · PDF + EPUB + 15 Vorlagen zum Ausdrucken + Notfallkarte + 7-Tage-Start
-**Domain/E-Mail (Platzhalter):** `https://wasdusagst.de` / `katrin@wasdusagst.de` · Keyword: `STUFEN`
+**Domain/E-Mail:** `https://wasdusagst.de` / `katrin@wasdusagst.de` · ManyChat-Keyword: `SCHULE`
 
 ---
 
@@ -117,4 +117,4 @@ keine weißen Ränder; dezente Seitenzahlen unten mittig (ab Seite 2, ohne Cover
       § 356a-Umsetzung, § 312j-Buttonbeschriftung, AGB/Widerruf/Datenschutz,
       Umsatzsteuer-Wortlaut (§ 19 UStG?), DSFA, Drittland/DPF
 - [ ] Steuerstatus klären („inkl. MwSt.“ wurde bewusst nicht verwendet)
-- [ ] Reels/Hooks + ManyChat-Keyword `STUFEN` (später)
+- [ ] Reels/Hooks (CTA: Kommentar `SCHULE`) + ManyChat-Funnel (später)

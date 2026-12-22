@@ -19,7 +19,7 @@
 | **Umfang Buch** | ~28.000–31.000 Wörter · 4 Teile · 12 Kapitel · 15 nummerierte Vorlagen · ~112–122 Seiten A4 |
 | **Sprache** | Deutsch (de-DE), Du-Form, kurze Sätze |
 | **Domain (Platzhalter)** | `https://wasdusagst.de` · `katrin@wasdusagst.de` |
-| **Kommentar-Keyword** | `STUFEN` |
+| **Kommentar-Keyword** | `SCHULE` (Devrim-Entscheid 2026-12-22; vorher `STUFEN`) |
 | **Version** | 1. Auflage 2026 |
 
 **Kernversprechen (ein Satz):**
