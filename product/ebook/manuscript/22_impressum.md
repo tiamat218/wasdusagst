@@ -11,6 +11,6 @@ Impressum am Buchende (vom Anfang hierher verschoben). Einzige Stelle im Buch mi
 
 © 2026 Devrim Cebe, Wilhelmstr. 66, 63911 Klingenberg am Main · Kontakt: katrin@wasdusagst.de
 
-**Hinweis zu Figur und KI:** Katrin Kaiser ist eine vollständig fiktive, KI-generierte Figur. Die Figur, ihre Biografie und die Texte dieses Buches wurden mit KI erstellt und redaktionell verantwortet. Die genannten Studien und Quellen sind echt und nachprüfbar. Die Erfahrungsgeschichte ist aus Schilderungen und Fachliteratur verdichtet und typisiert.
+**Hinweis zu Figur und KI:** Katrin Kaiser ist eine vollständig fiktive, KI-generierte Figur. Die Figur, ihre Biografie und die Texte dieses Buches wurden mit KI erstellt und redaktionell verantwortet. Die Erfahrungen, die Katrin schildert, basieren auf den echten Erfahrungen einer realen betroffenen Person. Die Figur und ihre Biografie sind vollständig fiktiv; die Schilderungen sind keine Eins-zu-eins-Biografie und wurden mit den Berichten weiterer betroffener Eltern und mit Fachliteratur zu einer Geschichte verdichtet und typisiert. Die genannten Studien und Quellen sind echt und nachprüfbar.
 
 **Wichtig:** Dieses Buch ist ein Praxis-Ratgeber für Eltern. Es ersetzt keine ärztliche, psychotherapeutische oder psychiatrische Behandlung, keine Diagnose und keine Rechtsberatung. Es kann nicht feststellen, ob dein Kind eine Angststörung, eine Depression, ADHS, eine körperliche Erkrankung oder etwas anderes hat. Das kann nur eine Ärztin, ein Arzt oder eine Psychotherapeutin.

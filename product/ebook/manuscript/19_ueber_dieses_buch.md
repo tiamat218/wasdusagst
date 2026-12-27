@@ -7,7 +7,7 @@ Enthält: Herkunft und Grenzen des Buches. KEIN KI-Hinweis (der steht nur im Imp
 
 # Über dieses Buch
 
-Dieses Buch ist aus vielen Quellen entstanden: aus Schilderungen von Eltern, aus Foren und Berichten, aus Gesprächen und aus der Fachliteratur. Die Geschichte, die Katrin erzählt, ist daraus verdichtet und typisiert. Sie ist keine Biografie einer einzelnen Person — aber sie beschreibt, was viele Familien erleben.
+Dieses Buch ist aus vielen Quellen entstanden: aus Schilderungen von Eltern, aus Foren und Berichten, aus Gesprächen und aus der Fachliteratur. Die Geschichte, die Katrin erzählt, basiert auf den echten Erfahrungen einer realen betroffenen Person und ist mit diesen Quellen verdichtet und typisiert. Sie ist keine Eins-zu-eins-Biografie — aber sie beschreibt, was viele Familien erleben.
 
 **Die Zahlen, Studien und Quellen sind echt.** Wo in diesem Buch eine Studie genannt wird, findest du sie im Kapitel „Woher das kommt“ mit Autor, Jahr und DOI oder PMID. Wo wir etwas nicht wissen, steht es da.
 
