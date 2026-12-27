@@ -27,15 +27,13 @@ Sie hatte recht. Ich nicht.
 
 Wenn ein Kind Angst vor der Schule hat, ist der Weg zurück kein Sprung. Ein Sprung wäre: morgen früh stehst du auf und gehst wieder einen ganzen Tag hin. Für ein Kind, dessen Körper bei dem Gedanken an die Schule Alarm schlägt, ist das wie ein Wurf ins tiefe Becken. Für jemanden, der nicht schwimmen kann.
 
-Der Weg zurück ist eine Treppe. Jede Sprosse ist so klein, dass dein Kind sie sich zutraut. Und jede Sprosse, die gelingt, macht die nächste ein kleines bisschen leichter. Fachleute nennen so etwas manchmal „kleine Schritte“ oder „Stufen der Annäherung“. Du kennst das aus dem Alltag: Nobody lernt das Fahrradfahren, indem er sofort über die große Kreuzung fährt.
+Der Weg zurück ist eine Treppe. Jede Sprosse ist so klein, dass dein Kind sie sich zutraut. Und jede Sprosse, die gelingt, macht die nächste ein kleines bisschen leichter. Fachleute nennen so etwas manchmal „kleine Schritte“ oder „Stufen der Annäherung“. Du kennst das aus dem Alltag: Niemand lernt das Fahrradfahren, indem er sofort über die große Kreuzung fährt.
 
-### Der Stufenplan hat drei Teile
-
-**Der Stufenplan**
+### Der Weg hat drei Schritte
 
 1. **Druck raus.** Kapitel 1 bis 4. Du beendest den Kampf am Morgen, verstehst die drei Gesichter, streichst die No-Go-Sätze und wirst das sichere Gegenüber.
-2. **Worte finden.** Kapitel 5 und 6. Du hast die 15 Vorlagen für dein Kind, die Schule und das Amt. Du holst die Schule ins Boot.
-3. **Stufen gehen.** Kapitel 8. Du vereinbarst mit der Schule eine Treppe mit fünf Stufen und gehst sie — im Tempo deines Kindes.
+2. **Worte finden.** Kapitel 5 bis 7. Du hast die 15 Vorlagen für dein Kind, die Schule und das Amt. Du holst die Schule ins Boot und weißt, was du tust, wenn das Amt schreibt.
+3. **Stufen gehen.** Dieses Kapitel. Das ist der Stufenplan: Du vereinbarst mit der Schule eine Treppe mit fünf Stufen und gehst sie — im Tempo deines Kindes.
 
 Dazu kommt die vierte Frage: **Wer noch helfen muss.** Kinderarzt, Kinder- und Jugendpsychotherapie, Schulpsychologie, Erziehungsberatung, Jugendamt. Wenn die Stufen nicht greifen, wenn Warnzeichen da sind, wenn dein Kind krank ist — dann holst du Fachleute dazu.
 
@@ -156,7 +154,7 @@ Stufe 1 ist keine vergeudete Zeit. Stufe 1 ist das Fundament. Ohne Verbindung un
 
 ## Kurz gesagt
 
-- Der Stufenplan: Druck raus · Worte finden · Stufen gehen (+ Wer noch helfen muss).
+- Der Weg: Druck raus · Worte finden · Stufen gehen (+ Wer noch helfen muss). Der dritte Schritt ist der Stufenplan.
 - Fünf Stufen: Verbindung · Auftauchen · Ankommen · Dabeisein · Ganze Tage.
 - Eine Stufe ist erreicht, wenn sie zweimal hintereinander geklappt hat.
 - Schreibt die Vereinbarung auf: Was, wer, wann, wo, wie lange.

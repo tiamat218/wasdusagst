@@ -52,8 +52,8 @@ Das ist keine Schuld der Schule. Sie war nicht dabei. Aber es ist deine Aufgabe,
 
 - Die **Schulpflicht** ist Ländersache. Sie beginnt in der Regel zwischen 6 und 7 Jahren und dauert je nach Land 9 oder 10 Jahre.
 - **Entschuldigungen**: In der Regel entschuldigen Eltern ihr Kind bei der Schule. Ab bestimmten Fehlzeiten kann die Schule ein ärztliches Attest verlangen.
-- **Bußgeld**: Es ist von Land zu Land unterschiedlich. In manchen Ländern sind es 10–15 € pro Fehltag (z. B. Hessen), in anderen bis zu 2.500 € (z. B. Berlin, Brandenburg, Mecklenburg-Vorpommern). Die Regelungen ändern sich. Frag bei deiner Schule oder beim Schulamt nach dem aktuellen Stand. Kapitel 7 geht darauf ein.
-- **Du bist keine Anwältin und ich bin keine.** Dieses Buch ist keine Rechtsberatung. Bei einem Bußgeldbescheid oder einer Anhörung kannst du dich von einer Rechtsberatung, Erziehungsberatung oder der Schulpsychologie beraten lassen.
+- **Bußgeld**: Es ist von Land zu Land unterschiedlich. In Bayern und Nordrhein-Westfalen sind bis zu 1.000 € möglich, in Berlin bis zu 2.500 €. In Hessen regelt ein Bußgeldkatalog die Beträge pro Fehltag. Die Regelungen ändern sich. Frag bei deiner Schule oder beim Schulamt nach dem aktuellen Stand. Kapitel 7 nennt die Beispiele mit Quelle und Stand.
+- **Ich bin keine Juristin, und dieses Buch ist keine Rechtsberatung.** Bei einem Bußgeldbescheid oder einer Anhörung kannst du dich von einer Rechtsberatung, Erziehungsberatung oder der Schulpsychologie beraten lassen.
 
 ### Die häufigsten Sätze der Schule — und was du antwortest
 

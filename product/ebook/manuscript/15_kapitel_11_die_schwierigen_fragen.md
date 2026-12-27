@@ -89,7 +89,7 @@ Sieh es wie eine Treppe, die rutschig wird. Du gehst einen Schritt zurück und d
 
 **Kurz gesagt:** Bei schweren Verläufen: ja. Der Weg beginnt meist beim Kinderarzt.
 
-Sinnvoll ist professionelle Hilfe, wenn dein Kind sehr lange fehlt (mehr als 40 Tage im Halbjahr). Auch wenn Warnzeichen da sind. Wenn es Anzeichen einer Depression gibt. Oder wenn es sich selbst verletzt. Der erste Anlaufpunkt ist oft die Kinderärztin oder der Kinderarzt; sie können weitervermitteln. Weitere Wege: Kinder- und Jugendpsychotherapie, Schulpsychologie, Erziehungsberatung und — in akuten Fällen — die Terminservicestelle 116117. Wartezeiten sind lang. Das Buch kann dich in der Zeit begleiten, aber es ersetzt keine Therapie.
+Sinnvoll ist professionelle Hilfe, wenn dein Kind an etwa jedem zehnten Schultag oder öfter fehlt, spätestens bei mehr als 40 Fehltagen im Halbjahr. Auch wenn Warnzeichen da sind. Wenn es Anzeichen einer Depression gibt. Oder wenn es sich selbst verletzt. Der erste Anlaufpunkt ist oft die Kinderärztin oder der Kinderarzt; sie können weitervermitteln. Weitere Wege: Kinder- und Jugendpsychotherapie, Schulpsychologie, Erziehungsberatung und — in akuten Fällen — die Terminservicestelle 116117. Wartezeiten sind lang. Das Buch kann dich in der Zeit begleiten, aber es ersetzt keine Therapie.
 
 Was du in der Wartezeit tun kannst: einen Termin bei der Schulpsychologie ausmachen (oft kürzer). Die Erziehungsberatung anrufen. Den Stufenplan mit der Schule beginnen. Bei der Krankenkasse nach einer Kostenerstattung für eine Psychotherapie fragen. Und: Wenn sich die Lage zuspitzt, geh über den Kinderarzt oder die Notaufnahme — nicht erst, wenn der Platz da ist.
 

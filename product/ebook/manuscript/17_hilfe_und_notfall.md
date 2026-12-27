@@ -75,8 +75,7 @@ Dieses Buch ist für den Alltag zwischen den Terminen. Es ist nicht für jede La
 
 **Zeitnah eine Fachperson hinzuziehen** solltest du, wenn:
 
-- dein Kind **mehr als 40 Tage im Schulhalbjahr** fehlt oder seit Wochen durchgehend zu Hause ist,
-- dein Kind **mehr als 10 % der Schulzeit** fehlt (das wird in der Fachsprache als „schwer“ eingeordnet),
+- dein Kind **an etwa jedem zehnten Schultag oder öfter** fehlt (ab 10 % der Schulzeit wird ein Verlauf in der Fachsprache als „schwer“ eingeordnet), spätestens bei **mehr als 40 Fehltagen im Schulhalbjahr**, oder seit Wochen durchgehend zu Hause ist,
 - du den Eindruck hast, dass eine **psychische Erkrankung** im Spiel ist,
 - **Mobbing oder Gewalt** nicht aufhört,
 - du nach **zwei bis vier Wochen** eigenständiger Schritte keine Entlastung spürst,

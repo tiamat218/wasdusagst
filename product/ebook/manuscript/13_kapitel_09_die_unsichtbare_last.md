@@ -27,7 +27,7 @@ Fast alle Eltern in dieser Situation kennen zwei Arten von Scham.
 
 Die **innere Scham** sagt: *Ich habe versagt. Ich hätte früher etwas merken müssen. Was ist bloß los mit meinem Kind — und mit mir?*
 
-Die **äußere Scham** sagt: *Die anderen sehen, dass etwas nicht stimmt. Sie denken, ich bin eine schlechte Mutter. Sie denken, mein Kind ist seltsam.*
+Die **äußere Scham** sagt: *Die anderen sehen, dass etwas nicht stimmt. Sie denken, ich bin eine schlechte Mutter oder ein schlechter Vater. Sie denken, mein Kind ist seltsam.*
 
 Die innere Scham redet leise, aber sie redet rund um die Uhr. Die äußere Scham taucht bei jedem Blick auf: auf dem Schulhof, im Kindergarten der Geschwister, bei der Familienfeier, in der WhatsApp-Gruppe der Klasseneltern.
 
@@ -103,7 +103,7 @@ Schreib darunter, was davon heute wahr ist — in deinen Worten. Es muss nicht s
 
 **Was du heute nicht lösen musst.** Streiche auf deiner To-do-Liste alles, was heute nicht passieren muss. Die Küche darf unordentlich sein. Die Wäsche darf liegen bleiben. Ein Telefonat kann warten. Du musst heute nicht die ganze Situation retten. Du musst heute nur den Tag schaffen.
 
-**Und der wichtigste Satz:** *Du bist nicht die Einzige.* Auch wenn du dich so fühlst. In fast jeder Straße gibt es eine Familie, die Ähnliches durchmacht und schweigt. Du bist nicht allein. Du bist nur allein mit dem Gefühl.
+**Und der wichtigste Satz:** *Es geht nicht nur dir so.* Auch wenn du dich so fühlst. In fast jeder Straße gibt es eine Familie, die Ähnliches durchmacht und schweigt. Du bist nicht allein. Du bist nur allein mit dem Gefühl.
 
 ## Wenn es nicht klappt
 

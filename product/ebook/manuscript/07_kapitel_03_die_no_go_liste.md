@@ -56,10 +56,6 @@ Aber schau dir die mittlere Spalte an. Das ist es, was ankommt.
 
 **„Was ist bloß los mit dir?“** Du willst wissen, was passiert. Dein Kind hört: *Mit dir stimmt etwas nicht.* Die Frage klingt wie eine Einladung, ist aber ein Verhör. Ein Verhör öffnet keine Tür.
 
-Vielleicht merkst du, dass du dich in mehreren Zeilen wiederfindest. Das ist normal. Fast alle Eltern sagen mindestens einen dieser Sätze. Du hast ihn nicht erfunden. Du hast ihn von überall her gehört: aus deiner eigenen Kindheit, von der Schule, von gut gemeinten Ratgebern.
-
-Jetzt weißt du es besser. Das ist genug.
-
 **„Du bist einfach faul.“** Du willst erklären, was du siehst. Dein Kind hört: *Ich bin nichts wert.* Und es wird sich noch mehr anstrengen, um zu verstecken, wie es ihm geht. „Faul“ ist ein Urteil über einen Menschen. Was du wirklich meinst, ist eine Beobachtung: Es geht nicht. Sag die Beobachtung.
 
 **„Ich bin enttäuscht von dir.“** Du willst zeigen, wie sehr du leidest. Dein Kind hört: *Ich habe versagt.* Und es fühlt sich schuldig — für etwas, das es nicht in der Hand hat. Deine Enttäuschung ist dein Gefühl. Dein Kind braucht sie nicht als Gepäck.
@@ -67,6 +63,10 @@ Jetzt weißt du es besser. Das ist genug.
 **„Wir haben doch alles versucht.“** Du willst sagen, dass du am Ende bist. Dein Kind hört: *Es ist hoffnungslos.* Und Hoffnungslosigkeit macht nicht mutig. Sie macht müde. Der Satz, der Mut macht, klingt so: „Wir haben viel versucht. Jetzt probieren wir es anders.“
 
 **„Dein Vater / deine Mutter hätte …“** Du willst die Verantwortung teilen. Dein Kind hört: *Du bist schuld.* Wenn ihr euch als Erwachsene uneinig seid, ist das eure Sache. Dein Kind sollte nicht zum Kampfplatz werden.
+
+Vielleicht merkst du, dass du dich in mehreren Zeilen wiederfindest. Das ist normal. Fast alle Eltern sagen mindestens einen dieser Sätze. Du hast ihn nicht erfunden. Du hast ihn von überall her gehört: aus deiner eigenen Kindheit, von der Schule, von gut gemeinten Ratgebern.
+
+Jetzt weißt du es besser. Das ist genug.
 
 ### Die drei Ersatzsätze
 

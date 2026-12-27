@@ -16,7 +16,7 @@ Die folgenden fünfzehn Vorlagen sind keine Zaubersprüche. Sie sind Angebote. D
 ## Wie du die Vorlagen benutzt
 
 - **Setz deine Worte ein.** Die eckigen Klammern sind Platzhalter. Namen, Zeiten, Daten.
-- **Ändere den Ton, bis er sich nach dir anhört.** Ein Satz, den du nicht sagen kannst, wirkt nicht. Nimm die Struktur, nicht die Sklaverei.
+- **Ändere den Ton, bis er sich nach dir anhört.** Ein Satz, den du nicht sagen kannst, wirkt nicht. Nimm die Struktur, nicht jedes einzelne Wort.
 - **Weniger ist mehr.** Du musst nicht alles sagen. Der erste Satz ist oft der wichtigste.
 - **Und: Du musst nicht jede Vorlage benutzen.** Eine, die zu dir passt, ist mehr wert als fünf, die du nur halb meinst.
 
@@ -47,12 +47,14 @@ Die folgenden fünfzehn Vorlagen sind keine Zaubersprüche. Sie sind Angebote. D
 
 > **Vorlage 1 — Der Morgen ohne Ultimatum**
 >
-> „Ich streite heute Morgen nicht mit dir. Ich gehe um halb acht los. Wenn du mitkommst, fahren wir zusammen. Wenn nicht, gehe ich allein — und sage in der Schule Bescheid, dass du heute nicht da bist. Wir reden heute Abend um halb sechs darüber. Bis dahin musst du nichts sagen.“
+> „Ich streite heute Morgen nicht mit dir. Ich gehe um halb acht los. Du kannst gern mitkommen. Wenn du heute nicht kannst, sage ich in der Schule Bescheid. Wir reden heute Abend um halb sechs darüber. Bis dahin musst du nichts sagen.“
 
 **Warum diese Worte wirken**
 
 - **„Ich streite nicht“** nimmt dem Morgen die Bühne für den Machtkampf. Du steigst aus dem Ring.
 - **Die klare Zeit** gibt deinem Kind Halt. Es muss nicht raten, was passiert.
+- **„Du kannst gern mitkommen“** ist ein Angebot, keine Forderung. Dein Kind darf Ja sagen, ohne das Gesicht zu verlieren.
+- **„Wenn du heute nicht kannst“** glaubt deinem Kind und sagt ihm zugleich, was dann passiert: Du meldest dich in der Schule. Es gibt keine Überraschung und keine Drohung.
 - **„Wir reden heute Abend“** verlegt das Schwere aus dem Morgen heraus — in einen Moment, in dem niemand unter Zeitdruck steht.
 - **„Bis dahin musst du nichts sagen“** nimmt den Druck, sofort zu antworten.
 
@@ -61,6 +63,8 @@ Die folgenden fünfzehn Vorlagen sind keine Zaubersprüche. Sie sind Angebote. D
 - Keine Drohung („Dann brauchst du gar nicht mehr kommen“).
 - Keine Verhandlung („Bitte, nur heute, dann …“).
 - Keine Lüge. Wenn du sagst, du meldest dich in der Schule, dann tust du das auch. Sag der Schule die Wahrheit: Dein Kind ist nicht da, ihr seid im Gespräch.
+
+*Ist dein Kind noch zu jung, um allein zu bleiben, kläre vorher, wer an diesem Morgen da ist. Der Satz bleibt derselbe.*
 
 ---
 
@@ -281,6 +285,8 @@ Wenn es zu viel wird: *„Ich gehe jetzt zwei Schritte zurück. Ich komme in zeh
 - „Du wirst schon sehen, wohin das führt.“
 - „Mir ist das nicht egal.“ — das ist dein Gefühl, nicht seine Antwort.
 
+*Wenn dein Kind dazu Sätze sagt wie „Es hat alles keinen Sinn“ oder „Ich will nicht mehr“: Nimm es ernst und frag direkt, ob es an Suizid denkt (Kapitel 11, Frage 15). Die Nummern stehen vorn und am Ende des Buches.*
+
 ---
 
 ## Gruppe 3: Für die Schule und das Amt
@@ -426,7 +432,7 @@ Dann: *1. Was hat die Schule beobachtet? 2. Was ist der nächste Schritt? 3. Wer
 
 **Was du nicht schreibst**
 
-- Nichts. Ein unbeantworteter Brief ist der schlechteste Brief.
+- Keine Nicht-Antwort. Ein unbeantworteter Brief ist der schlechteste Brief.
 - Eine wütende Antwort. Sie hilft dir nicht — und schadet deinem Kind.
 - Eine ärztliche Entschuldigung, die nicht stimmt. Keine falschen Atteste. Das ist keine Rechtsberatung und keine Empfehlung: Schulpflicht und Bußgeld sind Ländersache. Bei einem Bußgeldbescheid kannst du innerhalb der Frist Stellung nehmen. Erziehungsberatung, Schulpsychologie oder eine Rechtsberatung sagen dir, wie.
 

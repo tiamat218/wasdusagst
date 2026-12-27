@@ -39,7 +39,7 @@ Die folgenden Beispiele zeigen dir die Größenordnung. Sie sind keine Rechtsber
 | **Nordrhein-Westfalen** | Geldbuße bis 1.000 € | § 126 SchulG NRW |
 | **Berlin** | Geldbuße bis 2.500 € | § 126 SchulG Berlin |
 | **Bayern** | Geldbuße 5–1.000 € | Art. 119 BayEUG |
-| **Hessen** | Bußgeldkatalog; bei unentschuldigten Fehltagen rund um Ferien mindestens 200 €; genaue Beträge nach Katalog | § 181 HSchG, Bußgeldkatalog |
+| **Hessen** | Bußgeldkatalog (Erlass 2023): für Eltern je Fall 15 €, bei Wiederholung 20 €; bei unentschuldigten Fehltagen rund um die Ferien pauschal mindestens 200 € | § 181 HSchG, Bußgeldkatalog |
 | **Andere Länder** | Unterschiedlich; teils gestaffelt, teils bis 1.000–2.500 € | jeweiliges Schulgesetz |
 
 In vielen Ländern gibt es außerdem **Zwangs- und Ersatzmaßnahmen**. Zum Beispiel ein Zwangsgeld oder eine zwangsweise Zuführung durch die Behörde. Bei Jugendlichen sind auch Auflagen bis hin zu Jugendarrest möglich. Das sind rechtliche Möglichkeiten der Behörde. Dieses Buch empfiehlt sie nicht. Es nennt sie, damit du weißt, was im Raum steht.
@@ -141,7 +141,7 @@ Vorlage 13 am Ende von Kapitel 5 gibt dir den vollständigen Wortlaut.
 
 > „Ich habe solche Angst vor dem Jugendamt. Ich traue mich nicht, dort anzurufen.“
 
-Die Angst ist verständlich. Sie kommt aus den Geschichten, die man so hört. Aber die Menschen, die dort arbeiten, sehen jeden Tag Familien in schwierigen Lagen. Du bist nicht die erste Mutter, die anruft und sagt: „Ich weiß nicht weiter.“ Und du kannst zuerst bei einer unabhängigen Stelle anrufen: Erziehungsberatung oder Schulpsychologie. Sie sind kostenlos und sagen dir, was du tun kannst.
+Die Angst ist verständlich. Sie kommt aus den Geschichten, die man so hört. Aber die Menschen, die dort arbeiten, sehen jeden Tag Familien in schwierigen Lagen. Du bist nicht der erste Mensch, der anruft und sagt: „Ich weiß nicht weiter.“ Und du kannst zuerst bei einer unabhängigen Stelle anrufen: Erziehungsberatung oder Schulpsychologie. Sie sind kostenlos und sagen dir, was du tun kannst.
 
 > „Ich will nichts zugeben. Wenn ich schreibe, dass mein Kind nicht geht, mache ich mich angreifbar.“
 

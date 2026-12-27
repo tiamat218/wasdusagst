@@ -76,7 +76,7 @@ Ich bin keine Psychologin. Ich bin eine Mutter, die diese Situation kennt. Meine
 - dein Kind hat neurologische Symptome (Krampfanfälle, Lähmungen, Sehstörungen),
 - es gibt **Substanzkonsum** (Drogen, Alkohol, Tabletten),
 - dein Kind verletzt sich selbst, droht oder schreit in einer Weise, die dich erschreckt,
-- dein Kind fehlt **sehr häufig** (mehr als 40 Tage in einem Schulhalbjahr) oder ist seit Wochen durchgehend zu Hause,
+- dein Kind fehlt **häufig** (an etwa jedem zehnten Schultag oder öfter, spätestens bei mehr als 40 Tagen in einem Schulhalbjahr) oder ist seit Wochen durchgehend zu Hause,
 - du selbst bist an einem Punkt, an dem du nicht mehr kannst.
 
 Wenn eines davon zutrifft, ist dieses Buch nicht dein erster Schritt. Dein erster Schritt ist ein Mensch, der helfen kann. Kinderarzt, Kinder- und Jugendpsychotherapie, Schulpsychologie, Erziehungs- und Familienberatung, Jugendamt. In einer akuten Krise: der Notruf 112.

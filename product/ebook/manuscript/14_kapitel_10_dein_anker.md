@@ -29,13 +29,13 @@ Dafür gibt es einen Preis. Herzrasen. Magenschmerzen. Kopfschmerzen. Schlaflosi
 
 Das ist keine Schwäche. Das ist die Rechnung.
 
-Du musst das nicht wegdrücken. Du musst nicht stark sein. Du musst nicht „die Mutter, die das schafft“ sein. Du musst heute nur dasein. Für dein Kind — und für dich.
+Du musst das nicht wegdrücken. Du musst nicht stark sein. Du musst nicht „der Elternteil, der alles schafft“ sein. Du musst heute nur dasein. Für dein Kind — und für dich.
 
-### Du bist keine schlechte Mutter, wenn du für dich sorgst
+### Du bist kein schlechter Elternteil, wenn du für dich sorgst
 
 Vielleicht denkst du: *Ich kann jetzt nicht an mich denken. Mein Kind ist in Not.*
 
-Das stimmt. Dein Kind ist in Not. Und du bist der Mensch, der ihn am meisten braucht. Deshalb ist Fürsorge für dich keine Ablenkung. Sie ist Teil des Plans. Ein Auto mit leerem Tank fährt nicht weit. Ein Mensch mit leerem Tank auch nicht.
+Das stimmt. Dein Kind ist in Not. Und du bist der Mensch, den dein Kind am meisten braucht. Deshalb ist Fürsorge für dich keine Ablenkung. Sie ist Teil des Plans. Ein Auto mit leerem Tank fährt nicht weit. Ein Mensch mit leerem Tank auch nicht.
 
 ## Was du tun kannst
 
@@ -71,7 +71,7 @@ Schreib drei Sätze auf. Mehr nicht.
 | Ich gehe zehn Minuten raus. | [Uhrzeit] | allein / mit dem Hund / mit [Name] |
 | Ich rufe [Name] an. | [Uhrzeit] | [Name] |
 
-Und wenn es ein guter Tag ist, kommen Sie noch eine Zeile hinzu: **Etwas, das mir Freude macht.** Nicht, weil das jetzt wichtig wäre. Sondern weil du ein Mensch bist, kein Werkzeug.
+Und wenn es ein guter Tag ist, kommt noch eine Zeile hinzu: **Etwas, das mir Freude macht.** Nicht, weil das jetzt wichtig wäre. Sondern weil du ein Mensch bist, kein Werkzeug.
 
 ### Wann du dir selbst Hilfe holst
 

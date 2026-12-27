@@ -67,7 +67,7 @@ Wenn du in Foren und Gesprächen zuhörst, hörst du immer wieder dieselben Sät
 - „Ich will nicht anders sein.“
 - „Ich schaffe es nicht mehr.“
 
-Kein Kind steht morgens auf und beschließt: *Heute mache ich meiner Mutter das Leben schwer.* Ein Kind, das nicht zur Schule geht, hat meistens eine Lösung gefunden — für ein Problem, das es nicht benennen kann.
+Kein Kind steht morgens auf und beschließt: *Heute mache ich meinen Eltern das Leben schwer.* Ein Kind, das nicht zur Schule geht, hat meistens eine Lösung gefunden — für ein Problem, das es nicht benennen kann.
 
 ### Druck macht den Morgen nicht leiser
 
@@ -79,7 +79,7 @@ Und noch etwas: Wenn der Morgen bei euch immer wieder in Streit endet, lernt dei
 
 ### Der Satz, der dir helfen kann
 
-**Dein Kind ist nicht faul. Es ist nicht frech. Und du bist nicht die Mutter, die versagt hat.**
+**Dein Kind ist nicht faul. Es ist nicht frech. Und du hast nicht versagt.**
 
 Das ist keine Diagnose. Es ist eine neue Sicht auf dieselbe Situation. Sie ändert nichts an dem, was morgen passiert. Aber sie ändert, wie du morgen hineingehst.
 
@@ -91,7 +91,7 @@ Du hast in den letzten Wochen viel gehört. Von der Schule, von der Verwandtscha
 
 Dieser Satz ist ein Urteil, und er stimmt nicht.
 
-Die Ursachen von Schulverweigerung sind vielfältig. Angst, Überforderung, Mobbing, eine Krankheit, eine familiäre Belastung, ein Konflikt in der Schule — oft kommen mehrere Dinge zusammen. In Studien hängen Familienfaktoren nur schwach mit Schulverweigerung zusammen. Das heißt nicht, dass Familie keine Rolle spielt. Es heißt, dass es selten eine einzige Ursache gibt — und fast nie eine, die allein bei den Eltern liegt.
+Die Ursachen von Schulverweigerung sind vielfältig. Angst, Überforderung, Mobbing, eine Krankheit, eine familiäre Belastung, ein Konflikt in der Schule — oft kommen mehrere Dinge zusammen. In Studien zeigt sich zwar ein Zusammenhang zwischen Familienfaktoren und Schulverweigerung. Er ist aber nur klein bis mittel, und die Studien sind beobachtend: Sie können nicht sagen, was Ursache ist und was Folge (mehr dazu in „Woher das kommt“). Das heißt nicht, dass Familie keine Rolle spielt. Es heißt, dass es selten eine einzige Ursache gibt — und fast nie eine, die allein bei den Eltern liegt.
 
 Was du tun kannst, ist etwas anderes als Schuld. Du kannst hinschauen, verstehen, Worte finden und einen Schritt gehen. Das ist kein Urteil über deine Vergangenheit. Es ist deine Handlungsmacht für die Zukunft.
 
@@ -117,15 +117,13 @@ So fühlt es sich auch an. Die Schule schickt einen Brief und wartet. Das Amt ha
 
 Nichts davon macht dich dumm oder unfähig. Alles davon ist der Versuch, das Richtige zu tun. Du hast nicht zu wenig getan. Du hast nur gegen das falsche Problem gekämpft.
 
-## Der Stufenplan
+## Der Weg in drei Schritten
 
-In diesem Buch geht es nicht darum, dein Kind zu verändern. Es geht darum, die Situation zu verändern. Der Weg dafür hat drei Schritte und einen Namen.
-
-**Der Stufenplan**
+In diesem Buch geht es nicht darum, dein Kind zu verändern. Es geht darum, die Situation zu verändern. Der Weg dafür hat drei Schritte. Der dritte ist der Stufenplan, der dem Buch seinen Untertitel gibt.
 
 1. **Druck raus.** Du beendest den Kampf um jeden Morgen. Du lernst, was du sagst, wenn es eskalieren will. Und du erfährst, was in deinem Kind wahrscheinlich vorgeht: Angst, Erschöpfung, Rückzug — oder etwas, das eine Fachperson abklären muss.
 2. **Worte finden.** Du bekommst 15 Vorlagen: Wort für Wort für dein Kind, für die Schule und für das Amt. Du musst nicht formulieren. Du musst nur anfangen.
-3. **Stufen gehen.** Mit der Schule vereinbarst du einen Rückkehrplan in fünf kleinen Stufen. Von der ersten halben Stunde in der Nähe des Sekretariats bis zur vollen Woche.
+3. **Stufen gehen.** Das ist der Stufenplan: Mit der Schule vereinbarst du einen Rückkehrplan in fünf kleinen Stufen. Von der ersten halben Stunde in der Nähe des Sekretariats bis zur vollen Woche.
 
 Dazu kommt eine vierte Frage, die genauso wichtig ist: **Wer noch helfen muss.** Kinderarzt, Kinder- und Jugendpsychotherapie, Schulpsychologie, Erziehungsberatung, Jugendamt. Wann du allein weiterkommst — und wann nicht.
 
@@ -164,4 +162,4 @@ Vielleicht wirkt es so. Denk einen Moment darüber nach: Wenn dein Kind wirklich
 
 - „Sie müssen konsequenter sein“ ist ein Urteil, kein Rat. Druck verstärkt die Vermeidung.
 - Dein Kind ist weder faul noch frech. Es schützt sich vor etwas.
-- Du bist nicht allein mit der Schule. Der Weg hat drei Schritte: Druck raus · Worte finden · Stufen gehen.
+- Du bist nicht allein mit der Schule. Der Weg hat drei Schritte: Druck raus · Worte finden · Stufen gehen (der Stufenplan).

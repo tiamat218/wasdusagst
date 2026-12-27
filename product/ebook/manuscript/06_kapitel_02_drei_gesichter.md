@@ -19,6 +19,8 @@ Enthält: Drei Gesichter (Angst, Verweigerung, Schwänzen), Ursachen ohne Diagno
 
 Drei Kinder. Drei Familien. Drei Morgen, die alle anders aussehen. Und eine Sache, die sie verbindet: Kein einziges von ihnen ist faul.
 
+*Wenn dein Kind Sätze sagt wie Aishas „Es hat doch alles keinen Sinn“: Nimm sie ernst und frag direkt nach, ob es an Suizid denkt (Kapitel 11, Frage 15). Die Nummern stehen unter „Hilfe & Notfall“.*
+
 ## Was hier passiert
 
 „Ich gehe nicht mehr zur Schule“ ist eine Beschreibung, keine Erklärung. Hinter dem Satz kann sehr Unterschiedliches stecken. Im Alltag haben sich drei Bilder eingebürgert, die dir helfen, hinzusehen — ohne dass du dein Kind in eine Schublade steckst.
@@ -87,7 +89,7 @@ Es gibt eine einfache Übung, die dich davon abhält, aus einer Vermutung eine W
 | Was ich weiß | Was ich vermute | Was ich nicht wissen kann |
 |---|---|---|
 | „Tim ist seit 14 Schultagen nicht da.“ | „Vielleicht hat er Angst vor Mathe.“ | „Ob er eine Angststörung hat.“ |
-| „Er sagt, die Klasse ist doof.“ | „Vielleicht wird er ärgerlich gemobbt.“ | „Was zwischen ihm und der Klassenlehrerin vorgefallen ist.“ |
+| „Er sagt, die Klasse ist doof.“ | „Vielleicht wird er gemobbt.“ | „Was zwischen ihm und der Klassenlehrerin vorgefallen ist.“ |
 | „Morgens hat er Bauchschmerzen.“ | „Vielleicht ist es Stress.“ | „Ob eine körperliche Ursache dahintersteckt.“ |
 
 Ob du etwas weißt, vermutest oder nicht wissen kannst — das bestimmt deinen nächsten Schritt. Wissen heißt: du kannst es benennen und belegen. Vermuten heißt: du prüfst es, ohne dich auf eine Diagnose festzulegen. Nicht wissen heißt: du holst dir Hilfe, die es klären kann.
@@ -96,7 +98,7 @@ Ob du etwas weißt, vermutest oder nicht wissen kannst — das bestimmt deinen n
 
 Dieses Buch ist ein Anfang. Kein Ersatz für Fachleute. Bitte such dir Ärztin, Arzt, Kinder- und Jugendpsychotherapie oder Schulpsychologie, wenn:
 
-- dein Kind an **mehr als 40 Tagen im Schulhalbjahr** fehlt oder seit Wochen gar nicht geht,
+- dein Kind an **etwa jedem zehnten Schultag oder öfter** fehlt (ab 10 % der Schulzeit gilt ein Verlauf in der Fachsprache als „schwer“) — spätestens bei **mehr als 40 Fehltagen im Schulhalbjahr** — oder seit Wochen gar nicht geht,
 - es Anzeichen einer **Depression** gibt (anhaltende Niedergeschlagenheit, Hoffnungslosigkeit, Schlaf- und Appetitverlust),
 - es sich **selbst verletzt** oder von **Suizid** spricht,
 - **Gewalt** im Spiel ist oder dein Kind bedroht wird,
@@ -116,9 +118,9 @@ Was Mia geholfen hat: Die Mutter hat den Morgen entzerrt. Kein Verhandeln mehr, 
 
 ### Ben, 14, achte Klasse: „Ich will nicht.“
 
-Ben sagt seit Wochen nur noch: „Ich will nicht.“ Er liegt im Bett, dreht sich zur Wand. Wenn die Mutter ihn anfasst, schreit er. Sie hat das Handy eingezogen, den Computer gesperrt, mit Strafen gedroht. Nichts hat geholfen.
+Ben sagt seit Wochen nur noch: „Ich will nicht.“ Er liegt im Bett, dreht sich zur Wand. Wenn sein Vater ihn anfasst, schreit er. Der Vater hat das Handy eingezogen, den Computer gesperrt, mit Strafen gedroht. Nichts hat geholfen.
 
-Was Ben geholfen hat: Die Mutter hat aufgehört zu diskutieren. Sie hat gelernt, dass hinter Bens „Ich will nicht“ eine Überforderung steckt. Und die Angst vor einem Lehrer, der ihn vor der Klasse bloßgestellt hat. Die Schule hat einem Gespräch zugestimmt. Ben ist auf Stufe 2 eingestiegen: zweimal die Woche dreißig Minuten bei der Schulsozialarbeit. Von dort aus geht er inzwischen in zwei Fächer. Es gibt immer noch schlechte Wochen.
+Was Ben geholfen hat: Der Vater hat aufgehört zu diskutieren. Er hat gelernt, dass hinter Bens „Ich will nicht“ eine Überforderung steckt. Und die Angst vor einem Lehrer, der ihn vor der Klasse bloßgestellt hat. Die Schule hat einem Gespräch zugestimmt. Ben ist auf Stufe 2 eingestiegen: zweimal die Woche dreißig Minuten bei der Schulsozialarbeit. Von dort aus geht er inzwischen in zwei Fächer. Es gibt immer noch schlechte Wochen.
 
 ### Aisha, 16, zehnte Klasse: „Ist doch alles egal.“
 
